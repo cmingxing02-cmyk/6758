@@ -1,4 +1,4 @@
-﻿央视频道,#genre#
+央视频道,#genre#
 
 CCTV-1综合,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8$中国移动
 CCTV-2财经,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8$中国移动
@@ -737,8 +737,6 @@ HZTV-2,http://l2tp.yeedah.xyz:8000/udp/239.77.1.233:5146$广东汕头
 3请神迎灯,https://pan.beecld.com/f/O0XSA/003-%E8%AF%B7%E7%A5%9E%E3%80%81%E8%BF%8E%E7%81%AF%E3%80%81%E4%BB%99%E5%A7%AC%E6%8E%A5%E5%AD%90.mp4
 4进祠晋主,https://pan.beecld.com/f/XOmCM/004-%E8%BF%9B%E7%A5%A0%E6%99%8B%E4%B8%BB%E4%BB%AA%E5%BC%8F.mp4
 5庆典仪式,https://pan.beecld.com/f/1nwiK/005-%E5%BA%86%E5%85%B8%E4%BB%AA%E5%BC%8F.mp4
-
-
 
 
 
