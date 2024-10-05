@@ -597,6 +597,11 @@ CHC家庭影院,http://[2001:250:5800:1005::155]:80/liverespath/449d51febadb1520
 老澳,https://vdm6-ali.hrypl168.com/live/a6.flv
 老澳,https://vdm6-ali.kavimmensucat.com/live/2032-2.flv
 
+凤凰中文,http://182.138.185.96:6666/udp/239.93.0.162:2192
+凤凰中文,http://171.213.133.18:5555/udp/239.93.0.162:2192
+凤凰资讯,http://182.138.185.96:6666/udp/239.93.0.118:2191
+凤凰资讯,http://171.213.133.18:5555/udp/239.93.0.118:2191
+
 凤凰中文,http://58.144.154.93/qctv.fengshows.cn/live/0701pcc72.m3u8$720P
 凤凰资讯,http://58.144.154.93/qctv.fengshows.cn/live/0701pin72.m3u8$720P
 凤凰香港,http://58.144.154.93/qctv.fengshows.cn/live/0701phk72.m3u8$720P
