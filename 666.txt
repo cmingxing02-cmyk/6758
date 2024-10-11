@@ -187,6 +187,10 @@ CCTV-17农业农村,http://114.243.104.64:8822/rtp/239.3.1.151:8144$北京联通
 北京卫视,http://183.207.248.71/PLTV/3/224/3221228410/1.m3u8$优质源
 安徽卫视,http://183.207.248.71/PLTV/3/224/3221227653/1.m3u8$优质源
 大湾区卫视,http://221.5.12.130:2223/hls/59/index.m3u8$优质源
+大湾区卫视,http://113.67.164.10:8888/udp/239.77.0.215:5146$广东汕头
+大湾区卫视,http://116.28.124.202:8520/udp/239.77.0.215:5146$广东汕头
+大湾区卫视,http://tenfarr.com:4000/udp/239.77.0.215:5146$广东汕头
+大湾区卫视,http://l2tp.yeedah.xyz:8000/udp/239.77.0.215:5146$广东汕头
 东方卫视,http://183.207.248.71/PLTV/3/224/3221227732/1.m3u8$优质源
 东南卫视,http://183.207.248.71/PLTV/3/224/3221227670/1.m3u8$优质源
 广东卫视,http://183.207.248.71/PLTV/3/224/3221227673/1.m3u8$优质源
@@ -985,7 +989,7 @@ HZTV-2,http://l2tp.yeedah.xyz:8000/udp/239.77.1.233:5146$广东汕头
 汕头综合,http://yhj9.myqnapcloud.com:8686/rtp/239.77.1.130:5146$测试4
 汕头综合,http://www.recker.cc:4022/rtp/239.77.1.130:5146$测试5
 汕头综合,http://l2tp.yeedah.xyz:8000/udp/239.77.1.130:5146$测试6
-汕头综合,http://www.zzlag.top:9087/tsfile/live/1002_1.m3u8?key=txiptv
+汕头综合,http://www.zzlag.top:9087/tsfile/live/1002_1.m3u8?key=txiptv$测试7
 
 汕头经济生活,http://tenfarr.com:4000/rtp/239.253.43.46:5146$测试
 汕头经济生活,http://home.zackfair1993.xyz:8686/rtp/239.253.43.46:5146$测试
@@ -993,7 +997,7 @@ HZTV-2,http://l2tp.yeedah.xyz:8000/udp/239.77.1.233:5146$广东汕头
 汕头经济生活,http://yhj9.myqnapcloud.com:8686/rtp/239.253.43.46:5146$测试
 汕头经济生活,http://www.recker.cc:4022/rtp/239.253.43.46:5146$测试
 汕头经济生活,http://l2tp.yeedah.xyz:8000/udp/239.77.1.131:5146$测试
-汕头经济生活,http://www.zzlag.top:9087/tsfile/live/1003_1.m3u8?key=txiptv
+汕头经济生活,http://www.zzlag.top:9087/tsfile/live/1003_1.m3u8?key=txiptv$测试
 
 汕头文旅体育,http://tenfarr.com:4000/rtp/239.253.43.47:5146$测试
 汕头文旅体育,http://home.zackfair1993.xyz:8686/rtp/239.253.43.47:5146$测试
@@ -1001,7 +1005,7 @@ HZTV-2,http://l2tp.yeedah.xyz:8000/udp/239.77.1.233:5146$广东汕头
 汕头文旅体育,http://yhj9.myqnapcloud.com:8686/rtp/239.253.43.47:5146$测试
 汕头文旅体育,http://www.recker.cc:4022/rtp/239.253.43.47:5146$测试
 汕头文旅体育,http://l2tp.yeedah.xyz:8000/udp/239.253.43.47:5146$测试
-汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv
+汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv$测试
 
 
 笃庆堂,#genre#
