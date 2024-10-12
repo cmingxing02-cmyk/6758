@@ -38,6 +38,9 @@ CCTV-15音乐,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/inde
 CCTV-16奥林匹克,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8$中国移动
 CCTV-17农业农村,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8$中国移动
 
+CHC影迷电影,http://171.121.82.191:8082/rtp/226.0.2.93:8004$山西联通
+CHC动作电影,http://171.121.82.191:8082/rtp/226.0.2.94:8012$山西联通
+CHC家庭影院,http://171.121.82.191:8082/rtp/226.0.2.240:9820$山西联通
 超级体育,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225715/index.m3u8$中国移动
 精品体育,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225674/index.m3u8$中国移动
 超级电影,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8$中国移动
@@ -59,7 +62,6 @@ CCTV-17农业农村,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/322122576
 欢乐剧场,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225742/index.m3u8$中国移动
 怡伴健康,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225673/index.m3u8$中国移动
 潮妈辣婆,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225685/index.m3u8$中国移动
-军旅剧场,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225676/index.m3u8$中国移动
 军事评论,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225668/index.m3u8$中国移动
 中国功夫,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index.m3u8$中国移动
 农业致富,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225683/index.m3u8$中国移动
@@ -74,7 +76,7 @@ CCTV-17农业农村,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/322122576
 黑莓电影,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8$中国移动
 古装剧场,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225663/index.m3u8$中国移动
 家庭剧场,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225677/index.m3u8$中国移动
-
+军旅剧场,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225676/index.m3u8$中国移动
 
 CCTV-1综合,http://171.121.82.191:8082/rtp/226.0.2.153:9136$山西联通
 CCTV-2财经,http://171.121.82.191:8082/rtp/226.0.2.154:9144$山西联通
@@ -94,9 +96,7 @@ CCTV-14少儿,http://171.121.82.191:8082/rtp/226.0.2.166:9240$山西联通
 CCTV-15音乐,http://171.121.82.191:8082/rtp/226.0.2.32:8168$山西联通
 CCTV-16奥林匹克,http://171.121.82.191:8082/rtp/226.0.2.169:9264$山西联通
 CCTV-17农业农村,http://171.121.82.191:8082/rtp/226.0.2.170:9272$山西联通
-CHC家庭影院,http://171.121.82.191:8082/rtp/226.0.2.240:9820$山西联通
-CHC影迷电影,http://171.121.82.191:8082/rtp/226.0.2.93:8004$山西联通
-CHC动作电影,http://171.121.82.191:8082/rtp/226.0.2.94:8012$山西联通
+
 
 CCTV-1综合,http://60.220.167.211:8085/rtp/226.0.2.153:9136$山西联通
 CCTV-2财经,http://60.220.167.211:8085/rtp/226.0.2.154:9144$山西联通
