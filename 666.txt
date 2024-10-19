@@ -574,6 +574,9 @@ CHC家庭影院,http://cg11.hunancatv.cn:9090/live/CHCJTYY_8000.m3u8?deviceid=86
 凤凰中文,http://aktv.top/AKTV/live/aktv/null-3/AKTV.m3u8
 凤凰资讯,http://aktv.top/AKTV/live/aktv/null-4/AKTV.m3u8
 凤凰香港,http://aktv.top/AKTV/live/aktv/null-5/AKTV.m3u8
+凤凰中文,http://tttt.cetv.us.kg/api.php?id=2326&tk=e6fb477eac81788ee6
+凤凰资讯,http://tttt.cetv.us.kg/api.php?id=7729&tk=e6fb477eac81788ee6
+凤凰香港,http://tttt.cetv.us.kg/api.php?id=2904&tk=e6fb477eac81788ee6
 
 凤凰中文,http://171.213.211.209:8088/udp/239.93.0.162:2192$四川电信
 凤凰资讯,http://171.213.211.209:8088/udp/239.93.0.118:2191$四川电信
@@ -797,7 +800,6 @@ HZTV-2,http://14.117.233.162:9000/udp/239.77.1.233:5146$广东汕头
 汕头文旅体育,http://www.recker.cc:4022/rtp/239.253.43.47:5146$测试
 汕头文旅体育,http://l2tp.yeedah.xyz:8000/udp/239.253.43.47:5146$测试
 汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv$测试
-
 
 
 
