@@ -2,22 +2,22 @@
 
 CCTV-1综合,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV1hd-8M/live.m3u8
 CCTV-2财经,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV2hd-8M/live.m3u8
-CCTV-3综艺http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV3hd-8M/live.m3u8
-CCTV-4中文国际http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV4hd-8M/live.m3u8
+CCTV-3综艺,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV3hd-8M/live.m3u8
+CCTV-4中文国际,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV4hd-8M/live.m3u8
 CCTV-5体育,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV5hd-8M/live.m3u8
-CCTV-5+体育赛事http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV5+hd-8M/live.m3u8
-CCTV-6电影http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV6hd-8M/live.m3u8
-CCTV-7国防军事http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV7hd-8M/live.m3u8
-CCTV-8电视剧http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV8hd-8M/live.m3u8
-CCTV-9纪录http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV9hd-8M/live.m3u8
-CCTV-10科教http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV10hd-8M/live.m3u8
-CCTV-11戏曲http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV11hd-8M/live.m3u8
-CCTV-12社会与法http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV12hd-8M/live.m3u8
-CCTV-13新闻http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV13hd-8M/live.m3u8
-CCTV-14少儿http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV14hd-8M/live.m3u8
-CCTV-15音乐http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV15hd-8M/live.m3u8
-CCTV-16奥林匹克http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV16hd-8M/live.m3u8
-CCTV-17农业农村http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV17hd-8M/live.m3u8
+CCTV-5+体育赛事,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV5+hd-8M/live.m3u8
+CCTV-6电影,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV6hd-8M/live.m3u8
+CCTV-7国防军事,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV7hd-8M/live.m3u8
+CCTV-8电视剧,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV8hd-8M/live.m3u8
+CCTV-9纪录,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV9hd-8M/live.m3u8
+CCTV-10科教,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV10hd-8M/live.m3u8
+CCTV-11戏曲,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV11hd-8M/live.m3u8
+CCTV-12社会与法,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV12hd-8M/live.m3u8
+CCTV-13新闻,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV13hd-8M/live.m3u8
+CCTV-14少儿,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV14hd-8M/live.m3u8
+CCTV-15音乐,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV15hd-8M/live.m3u8
+CCTV-16奥林匹克,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV16hd-8M/live.m3u8
+CCTV-17农业农村,http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV17hd-8M/live.m3u8
 
 CCTV-1综合,http://183.188.195.24:6001/rtp/226.0.2.153:9136$山西联通
 CCTV-2财经,http://183.188.195.24:6001/rtp/226.0.2.154:9144$山西联通
@@ -878,6 +878,12 @@ HZTV-2,http://113.76.149.109:4022/udp/239.77.1.233:5146$广东汕头
 汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv$测试
 
 
+笃庆堂,#genre#
 
+1升龛升匾打油火,https://pan.beecld.com/f/LZLCP/001-%E5%BA%8F%E3%80%81%E5%8D%87%E9%BE%9B%E5%8D%87%E5%8C%BE%E3%80%81%E6%89%93%E6%B2%B9%E7%81%AB.mp4
+2迎灵土合炉法会,https://pan.beecld.com/f/8JLCm/002-%E8%BF%8E%E7%81%B5%E5%9C%9F%E3%80%81%E5%90%88%E7%82%89%E3%80%81%E6%B3%95%E4%BC%9A.mp4
+3请神迎灯,https://pan.beecld.com/f/O0XSA/003-%E8%AF%B7%E7%A5%9E%E3%80%81%E8%BF%8E%E7%81%AF%E3%80%81%E4%BB%99%E5%A7%AC%E6%8E%A5%E5%AD%90.mp4
+4进祠晋主,https://pan.beecld.com/f/XOmCM/004-%E8%BF%9B%E7%A5%A0%E6%99%8B%E4%B8%BB%E4%BB%AA%E5%BC%8F.mp4
+5庆典仪式,https://pan.beecld.com/f/1nwiK/005-%E5%BA%86%E5%85%B8%E4%BB%AA%E5%BC%8F.mp4
 
 
