@@ -19,6 +19,25 @@ CCTV-15音乐http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV15hd-8M/live.m3u8
 CCTV-16奥林匹克http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV16hd-8M/live.m3u8
 CCTV-17农业农村http://zhixiao.outside.live.pthv.gitv.tv/live/CCTV17hd-8M/live.m3u8
 
+CCTV-1综合,http://cetv.834941194.xyz/api.php?id=6152&tk=09622fc99a70a984ad
+CCTV-2财经,http://cetv.834941194.xyz/api.php?id=2445&tk=09622fc99a70a984ad
+CCTV-3综艺,http://cetv.834941194.xyz/api.php?id=5974&tk=09622fc99a70a984ad
+CCTV-4中文国际,http://cetv.834941194.xyz/api.php?id=8540&tk=09622fc99a70a984ad
+CCTV-5体育,http://cetv.834941194.xyz/api.php?id=5435&tk=09622fc99a70a984ad
+CCTV-5+体育赛事,http://cetv.834941194.xyz/api.php?id=1273&tk=09622fc99a70a984ad
+CCTV-6电影,http://cetv.834941194.xyz/api.php?id=9107&tk=09622fc99a70a984ad
+CCTV-7国防军事,http://cetv.834941194.xyz/api.php?id=9306&tk=09622fc99a70a984ad
+CCTV-8电视剧,http://cetv.834941194.xyz/api.php?id=7400&tk=09622fc99a70a984ad
+CCTV-9纪录,http://cetv.834941194.xyz/api.php?id=8787&tk=09622fc99a70a984ad
+CCTV-10科教,http://cetv.834941194.xyz/api.php?id=0122&tk=09622fc99a70a984ad
+CCTV-11戏曲,http://cetv.834941194.xyz/api.php?id=0611&tk=09622fc99a70a984ad
+CCTV-12社会与法,http://cetv.834941194.xyz/api.php?id=5888&tk=09622fc99a70a984ad
+CCTV-13新闻,http://cetv.834941194.xyz/api.php?id=4905&tk=09622fc99a70a984ad
+CCTV-14少儿,http://cetv.834941194.xyz/api.php?id=2699&tk=09622fc99a70a984ad
+CCTV-15音乐,http://cetv.834941194.xyz/api.php?id=7629&tk=09622fc99a70a984ad
+CCTV-16奥林匹克,http://cetv.834941194.xyz/api.php?id=4675&tk=09622fc99a70a984ad
+CCTV-17农业农村,http://cetv.834941194.xyz/api.php?id=7741&tk=09622fc99a70a984ad
+
 CCTV-1综合,http://118.79.7.18:6001/rtp/226.0.2.153:9136$山西联通
 CCTV-2财经,http://118.79.7.18:6001/rtp/226.0.2.154:9144$山西联通
 CCTV-3综艺,http://118.79.7.18:6001/rtp/226.0.2.208:9576$山西联通
@@ -672,8 +691,9 @@ IPTV电影,http://114.243.106.85:8888/rtp/239.3.1.84:4120$北京联通
 凤凰中文,http://aktv.top/AKTV/live/aktv/null-3/AKTV.m3u8
 凤凰资讯,http://aktv.top/AKTV/live/aktv/null-4/AKTV.m3u8
 凤凰香港,http://aktv.top/AKTV/live/aktv/null-5/AKTV.m3u8
-凤凰中文,http://cetv.834941194.xyz/api.php?id=1444&tk=b5254b6bdee68ece97
-凤凰香港,http://cetv.834941194.xyz/api.php?id=5265&tk=b5254b6bdee68ece97
+凤凰中文,http://cetv.834941194.xyz/api.php?id=2927&tk=09622fc99a70a984ad
+凤凰资讯,http://cetv.834941194.xyz/api.php?id=1505&tk=09622fc99a70a984ad
+凤凰香港,http://cetv.834941194.xyz/api.php?id=5063&tk=09622fc99a70a984ad
 凤凰中文,http://171.213.15.130:4022/udp/239.93.0.162:2192
 凤凰中文,http://171.213.211.209:8088/udp/239.93.0.162:2192
 凤凰中文,http://171.213.193.13:5555/udp/239.93.0.162:2192
@@ -918,6 +938,7 @@ HZTV-2,http://14.117.233.162:9000/udp/239.77.1.233:5146$广东汕头
 汕头文旅体育,http://113.83.242.5:4022/rtp/239.253.43.47:5146$测试
 汕头文旅体育,http://l2tp.yeedah.xyz:8000/udp/239.253.43.47:5146$测试
 汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv$测试
+
 
 
 
