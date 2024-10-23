@@ -6,21 +6,14 @@
     "sites": [
         {
             "key": "豆瓣",
-            "name": "🌈豆瓣┃反馈QQ群:665981772",
+            "name": "🦜我不是朱雀",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0
         },
         {
-            "key": "配置",
-            "name": "⚙️网盘┃配置",
-            "type": 3,
-            "searchable": 0,
-            "api": "csp_Config"
-        },
-        {
             "key": "csp_zhizhen",
-            "name": "🌹至臻┃4K",
+            "name": "🌹至臻┃4K4K",
             "type": 3,
             "api": "csp_Duopan",
             "filterable": 1,
@@ -33,7 +26,7 @@
         },
         {
             "key": "csp_wanou",
-            "name": "🧸玩偶┃4K",
+            "name": "🧸玩偶┃自建4K",
             "api": "csp_Wogg",
             "type": 3,
             "searchable": 1,
@@ -58,6 +51,17 @@
             "filterable": 1
         },
         {
+            "key": "酷影",
+            "name": "🥥酷影┃4K",
+            "playerType": 1,
+            "type": 3,
+            "api": "csp_AppYsV2",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "http://122.228.85.203:3366/api.php/app/"
+        },
+        {
             "key": "115",
             "name": "💓‍115┃4K💓‍",
             "type": 3,
@@ -75,6 +79,13 @@
             "type": 3,
             "click": "document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();",
             "api": "csp_FreeOK"
+        },
+        {
+            "key": "配置",
+            "name": "⚙️网盘┃配置",
+            "type": 3,
+            "searchable": 0,
+            "api": "csp_Config"
         },
         {
             "key": "csp_NanGua",
@@ -123,7 +134,7 @@
         },
         {
             "key": "csp_农民",
-            "name": "🐶农民┃独家",
+            "name": "🐶汪汪┃独家",
             "type": 3,
             "api": "csp_Nongm"
         },
@@ -142,7 +153,7 @@
         },
         {
             "key": "蚂蚁",
-            "name": "🌞蚂蚁┃去广",
+            "name": "🌞去广┃测试",
             "type": 1,
             "api": "https://360zy.com/api.php/provide/vod",
             "playUrl": "json:http://110.42.3.99:880/rmm.php/?url=",
