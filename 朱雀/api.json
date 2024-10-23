@@ -1,7 +1,6 @@
-//关注微信公众号：奇奇乐分享，发送“本地包”，获取本地包更新链接与图文教程。
 
 {
-    "spider": "./spider.jar",
+    "spider":"https://gitee.com/yiwu369/6758/raw/master/朱雀/spider.jar",
     "logo": "http://www.ppxys.vip/upload/mxprocms/20240615-1/ac058e14dbf22f6f7520868d5022c65f.gif",
     "wallpaper": "http://www.mpanso.com/%E5%B0%8F%E7%B1%B3/mpansou.php",
     "sites": [
@@ -13,8 +12,15 @@
             "searchable": 0
         },
         {
+            "key": "配置",
+            "name": "⚙️网盘┃配置",
+            "type": 3,
+            "searchable": 0,
+            "api": "csp_Config"
+        },
+        {
             "key": "csp_zhizhen",
-            "name": "🌹至臻┃4K4K",
+            "name": "🌹至臻┃4K",
             "type": 3,
             "api": "csp_Duopan",
             "filterable": 1,
@@ -27,7 +33,7 @@
         },
         {
             "key": "csp_wanou",
-            "name": "🧸玩偶┃自建4K",
+            "name": "🧸玩偶┃4K",
             "api": "csp_Wogg",
             "type": 3,
             "searchable": 1,
@@ -52,17 +58,6 @@
             "filterable": 1
         },
         {
-            "key": "酷影",
-            "name": "🥥酷影┃4K",
-            "playerType": 1,
-            "type": 3,
-            "api": "csp_AppYsV2",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "http://122.228.85.203:3366/api.php/app/"
-        },
-        {
             "key": "115",
             "name": "💓‍115┃4K💓‍",
             "type": 3,
@@ -80,13 +75,6 @@
             "type": 3,
             "click": "document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();",
             "api": "csp_FreeOK"
-        },
-        {
-            "key": "配置",
-            "name": "⚙️网盘┃配置",
-            "type": 3,
-            "searchable": 0,
-            "api": "csp_Config"
         },
         {
             "key": "csp_NanGua",
@@ -131,11 +119,11 @@
             "searchable": 1,
             "quickSearch": 0,
             "changeable": 0,
-            "ext": "./json/bilibili.json"
+            "ext":"https://gitee.com/yiwu369/6758/raw/master/朱雀/json/bilibili.json"
         },
         {
             "key": "csp_农民",
-            "name": "🐶汪汪┃独家",
+            "name": "🐶农民┃独家",
             "type": 3,
             "api": "csp_Nongm"
         },
@@ -154,7 +142,7 @@
         },
         {
             "key": "蚂蚁",
-            "name": "🌞去广┃测试",
+            "name": "🌞蚂蚁┃去广",
             "type": 1,
             "api": "https://360zy.com/api.php/provide/vod",
             "playUrl": "json:http://110.42.3.99:880/rmm.php/?url=",
@@ -217,7 +205,7 @@
             "changeable": 1,
             "playerType": "2",
             "api": "csp_XBPQ",
-            "jar": "./jars/4K.jar",
+            "jar":"https://gitee.com/yiwu369/6758/raw/master/朱雀/jars/4K.jar",
             "ext": {
                 "请求头": "User-Agent$Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1",
                 "编码": "UTF-8",
@@ -302,7 +290,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
-            "jar": "./jars/4K.jar",
+            "jar":"https://gitee.com/yiwu369/6758/raw/master/朱雀/jars/4K.jar",
             "playerType": "2",
             "api": "csp_XBPQ",
             "ext": {
@@ -364,8 +352,8 @@
             "key": "Jrsjs",
             "name": "🏀JRS┃球迷",
             "type": 3,
-            "api": "./api/drpy2.min.js",
-            "ext": "./js/jrk.js",
+            "api":"https://gitee.com/yiwu369/6758/raw/master/朱雀/api/drpy2.min.js",
+            "ext":"https://gitee.com/yiwu369/6758/raw/master/朱雀/js/jrk.js",
             "style": {
                 "type": "list"
             },
@@ -378,7 +366,7 @@
             "name": "🌾米搜┃自营",
             "type": 3,
             "api": "csp_MiSou",
-            "ext": "./txt/kk.txt"
+            "ext":"https://gitee.com/yiwu369/6758/raw/master/朱雀/txt/kk.txt"
         },
         {
             "key": "push_agent",
@@ -387,7 +375,7 @@
             "api": "csp_Push",
             "playerType": "1",
             "searchable": 0,
-            "ext": "./txt/kk.txt"
+            "ext":"https://gitee.com/yiwu369/6758/raw/master/朱雀/txt/kk.txt"
         }
     ],
     "parses": [
@@ -464,13 +452,13 @@
         {
             "name": "直播",
             "type": 0,
-            "url": "./lives/直播.txt",
+            "url":"https://gitee.com/yiwu369/6758/raw/master/朱雀/lives/直播.txt",
             "epg": ""
         },
         {
             "name": "直播2",
             "type": 0,
-            "url": "./lives/直播2.txt",
+            "url":"https://gitee.com/yiwu369/6758/raw/master/朱雀/lives/直播2.txt",
             "epg": ""
         }
     ]
