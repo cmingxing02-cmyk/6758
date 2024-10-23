@@ -1,11 +1,11 @@
-﻿{
+{
   "spider": "https://gitee.com/yiwu369/6758/raw/master/jar/PandaQ241016.jar",
   "wallpaper": "http://like.xn--z7x900a.com/ppic/feimao.php",
   "logo": "https://like.xn--z7x900a.com/panda/0262.png",
   "sites": [
     {
       "key": "drpy_js_豆瓣",
-      "name": "🐼┃备用公众号┃我不是肥猫",
+      "name": "🐼我不是肥猫",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -314,10 +314,10 @@
       "key": "酷奇",
       "name": "🎤┃酷奇┃MV",
       "type": 3,
-      "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+      "api": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/酷奇MV.js"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/酷奇MV.js"
     },
     {
       "key": "MTV",
@@ -326,36 +326,36 @@
       "api": "csp_Bili",
       "searchable": 0,
       "quickSearch": 0,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/MTV.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/MTV.json"
     },
     {
       "key": "虎牙直播js",
       "name": "🐯┃虎牙┃直播",
       "type": 3,
-      "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+      "api": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "playerType": 1,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/huya2.js"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/huya2.js"
     },
     {
       "key": "斗鱼js",
       "name": "🐟┃斗鱼┃直播",
       "type": 3,
-      "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+      "api": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "playerType": 1,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/斗鱼直播.js"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/斗鱼直播.js"
     },
     {
       "key": "聚短视频js",
       "name": "📽┃️聚短┃视频",
       "type": 3,
-      "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+      "api": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/短视频.js"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/短视频.js"
     },
     {
       "key": "drpy_js_310直播",
@@ -396,13 +396,13 @@
       "type": 3,
       "api": "csp_Bili",
       "playerType": 1,
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/bilibili.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/bilibili.json"
     },
     {
       "key": "儿童",
       "name": "📚┃儿童┃启蒙",
       "type": 3,
-      "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+      "api": "https://gitee.com/yiwu369/6758/raw/master/玄武/js/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -424,7 +424,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/少儿教育.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/少儿教育.json"
     },
     {
       "key": "小学",
@@ -438,7 +438,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/小学课堂.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/小学课堂.json"
     },
     {
       "key": "初中",
@@ -452,7 +452,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/初中课堂.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/初中课堂.json"
     },
     {
       "key": "高中",
@@ -466,7 +466,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/高中课堂.json"
+      "ext": "https://gitee.com/yiwu369/6758/raw/master/玄武/json/高中课堂.json"
     },
     {
       "key": "push_agent",
@@ -535,8 +535,8 @@
       "name": "live",
       "type": 0,
       "playerType": 1,
-      "url": "",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "url": "https://codeberg.org/yiwu369/6758/raw/branch/main/666.txt",
+      "epg": "http://diyp10.112114.xyz/",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
   ]
