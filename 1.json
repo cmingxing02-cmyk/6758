@@ -36,7 +36,7 @@
 "danMu": "弹"}},
 {
 "key":"蜡笔弹幕",
-"name":"🐲蜡笔网盘",
+"name":"✏️蜡笔网盘",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
 "type":3,
 "api":"csp_Wobg",
@@ -54,7 +54,7 @@
 },
 {
 "key":"木偶弹幕",
-"name":"🐲木偶网盘",
+"name":"🧸木偶网盘",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
 "type":3,
 "api":"csp_Wobg",
@@ -73,7 +73,7 @@
 },
 {
 "key":"我的阿里",
-"name":"🐲我的阿里",
+"name":"🎁我的阿里",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
 "type":3,
 "api":"csp_MyAli",
@@ -91,7 +91,7 @@
 },
 {
 "key":"我的夸克",
-"name":"🐲我的夸克",
+"name":"🎁我的夸克",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
 "type":3,
 "api":"csp_MyQuark",
@@ -109,7 +109,7 @@
 },
 {
 "key":"我的UC",
-"name":"🐲我的UC",
+"name":"🎁我的UC",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
 "type":3,
 "api":"csp_MyUc",
@@ -238,7 +238,7 @@
 "动画片",
 "中国动漫"]},
 {"key":"短剧",
-"name":"☀原创短剧",
+"name":"🏆原创短剧",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/cc.jar",
 "type":3,
 "api":"csp_Djtt",
@@ -246,7 +246,7 @@
 "quickSearch":1,
 "changeable":1},
 {"key":"原创",
-"name":"☀原创影视",
+"name":"🏆原创影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":3,
 "api":"csp_YCyz",
