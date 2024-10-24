@@ -164,7 +164,20 @@
 "filterable":1, 
 "timeout":60, 
 "ext":"https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/tokenm.json$$$https://tv.yydsys.top/$$$noproxy$$$1$$$https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/wogg.json"}, 
-
+        {
+            "key": "csp_zhizhen",
+            "name": "🏵至臻4K",
+            "jar": "https://gitee.com/yiwu369/6758/raw/master/朱雀/spider.jar",
+            "type": 3,
+            "api": "csp_Duopan",
+            "filterable": 1,
+            "ext": {
+                "site_urls": [
+                    "http://mihdr.top",
+                    "http://mpanso.com"
+                ]
+            }
+        },
 {"key":"360_spider",
 "name":"🔰360影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
