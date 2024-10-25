@@ -23,7 +23,7 @@
 "ratio": 1.43
 }},
 {
-"key": "玩偶1",
+"key": "WoGG",
 "name": "🐲青龙4K‍",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/wex.txt",
 "type": 3,
@@ -33,7 +33,6 @@
 "ext": {
 "Cloud-drive": "tvfan/Cloud-drive.txt",
 "from": "4k|auto",
-"siteUrl": "https://www.wogg.net/",
 "danMu": "弹"}},
 
 {"key": "玩偶",
