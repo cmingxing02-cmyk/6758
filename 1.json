@@ -30,7 +30,12 @@
 "api": "csp_Wogg",
 "searchable": 1,
 "changeable": 1
-},
+"ext": {
+"Cloud-drive": "tvfan/Cloud-drive.txt",
+"from": "4k|auto",
+"siteUrl": "https://www.wogg.net/",
+"danMu": "弹"}},
+
 {"key": "玩偶",
 "name": "🧸玩偶哥哥",
 "type": 3,
