@@ -22,18 +22,8 @@
 "type": "rect",
 "ratio": 1.43
 }},
-{
-"key": "WoGG",
-"name": "🐲青龙4K‍",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/wex.txt",
-"type": 3,
-"api": "csp_MyQuark",
-"searchable": 1,
-"changeable": 1
-},
-
 {"key": "玩偶",
-"name": "🧸玩偶哥哥",
+"name": "🐲青龙4K‍",
 "type": 3,
 "api": "csp_WoGG",
 "searchable": 1,
