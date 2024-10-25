@@ -22,18 +22,24 @@
 "type": "rect",
 "ratio": 1.43
 }},
-{"key": "玩偶",
-"name": "🧸玩偶哥哥",
-"type": 3,
-"api": "csp_WoGG",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt",
-"from": "4k|auto",
-"siteUrl": "https://www.wogg.net/",
-"danMu": "弹"}},
+    {
+      "key": "玩偶弹幕版",
+      "name": "🧸玩偶哥哥",
+      "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/okpng.txt",
+      "type": 3,
+      "api": "csp_Wogg",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "token": "file://TV/ali_token.txt",
+        "cookie": "file://TV/quark_cookie.txt",
+        "uc_cookie": "file://TV/uc_cookie.txt",
+        "wogg": true,
+        "danmu": true
+      },
+      "timeout": 30
+    },
 {
 "key":"蜡笔弹幕",
 "name":"✏️蜡笔网盘",
