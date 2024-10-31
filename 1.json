@@ -122,28 +122,31 @@
 },
 {"key":"yydsys",
 "name":"🏵多多影视",
-"jar": "https://codeberg.org/yiwu369/6758/raw/branch/main/jar/pg.jar",
-"type":3,
-"api":"csp_Wobg",
-"quickSearch":1, 
-"changeable":1, 
-"filterable":1, 
-"timeout":60, 
-"ext":"https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/tokenm.json$$$https://tv.yydsys.top/$$$noproxy$$$1$$$https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/wogg.json"}, 
+"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_kongbai",
+"searchable": 1,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+"siteUrl": "https://tv.yydsys.top/",
+"filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+ }
+ },
 {
 "key": "csp_zhizhen",
 "name": "🏵至臻4K",
- "jar": "https://codeberg.org/yiwu369/6758/raw/branch/main/朱雀/spider.jar",
-"type": 3,
-"api": "csp_Duopan",
-"filterable": 1,
-"ext": {
-"site_urls": [
-"http://mihdr.top",
-"http://mpanso.com"
-]
-}
-},
+"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+   "type": 3,
+    "api": "csp_kongbai",
+    "searchable": 1,
+    "changeable": 0,
+    "ext": {
+    "commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+    "siteUrl": "http://mpanso.com/",
+    "filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+    }
+  },
 {"key":"360_spider",
 "name":"🔰360秒播",
 "jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/Hk.jar",
