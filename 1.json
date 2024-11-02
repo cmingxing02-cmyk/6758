@@ -1,5 +1,5 @@
 {
-"spider": "https://codeberg.org/yiwu369/6758/raw/branch/main//jar/fan.txt",
+"spider": "https://gitee.com/yiwu369/6758/raw/master/jar/fan.txt",
 "wallpaper": "https://深色壁纸.xxooo.cf/",
 "sites":[
 {"key":"豆豆",
@@ -12,13 +12,13 @@
 {
 "key": "ConfigCenter",
 "name": "🐲网盘配置",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_ConfigCenter",
 "searchable": 0,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/json/peizhi.json"
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
 }
 },
 {"key": "玩偶",
@@ -36,48 +36,48 @@
 {
 "key":"木偶哥哥",
 "name":"🧸木偶哥哥",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
 "siteUrl": "http://mogg.top/",
- "filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+ "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
 }
 },
 {
 "key":"蜡笔网盘",
 "name":"✏️蜡笔网盘",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
 "siteUrl": "http://labipan.com/",
-"filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
 }
 },
 {
 "key": "网盘集合",
 "name": "网盘集合|4K",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_网盘集合",
 "searchable": 1,
 "filterable": 0,
 "switchable": 0,
 "ext": {
-"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/json/peizhi.json",
-"share": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/json/网盘集合.json"
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
+"share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
 }
 },
 {"key":"贱贱",
 "name":"🧲荐片影视",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/cc.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/cc.jar",
 "type":3,
 "searchable":1,
 "quickSearch":1,
@@ -106,7 +106,7 @@
 {
 "key": "哔哩FM",
 "name": "💮哔哩哔哩",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_Bili",
 "searchable": 1,
@@ -116,40 +116,40 @@
 "ratio": 1.433
 },
 "ext": {
-"json": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/json/bilibili.json",
+"json": "https://gitee.com/yiwu369/6758/raw/master/zx/json/bilibili.json",
 "cookie": ""
 }
 },
 {"key":"yydsys",
 "name":"🏵多多影视",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
 "siteUrl": "https://tv.yydsys.top/",
-"filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
  }
  },
 {
 "key": "csp_zhizhen",
 "name": "🏵至臻4K",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/zx/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
    "type": 3,
     "api": "csp_kongbai",
     "searchable": 1,
     "changeable": 0,
     "ext": {
-    "commonConfig": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/peizhi.json",
+    "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
     "siteUrl": "http://mpanso.com/",
-    "filter": "https://codeberg.org/yiwu369/6758/raw/branch/main/zx/wogg.json"
+    "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
     }
   },
 {"key":"360_spider",
 "name":"🔰360秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/Hk.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
 "api":"csp_SP360",
 "type":3,
 "filterable":1,
@@ -158,7 +158,7 @@
 "playUrl":"https://jx.m3u8.tv/jiexi/?url="},
 {"key":"可可影视",
 "name":"💞可可秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/C1.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/C1.jar",
 "type":3,
 "api":"csp_XBPQ",
 "searchable":1,
@@ -176,7 +176,7 @@
     },
 {"key":"火狐",
 "name":"🦊茶杯狐",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":1,
 "api":"https://hhzyapi.com/api.php/provide/vod/",
 "searchable":1,
@@ -205,7 +205,7 @@
 "中国动漫"]},
 {"key":"短剧",
 "name":"🏆原创短剧",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/cc.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/cc.jar",
 "type":3,
 "api":"csp_Djtt",
 "searchable":1,
@@ -213,7 +213,7 @@
 "changeable":1},
 {"key":"原创",
 "name":"🏆原创影视",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":3,
 "api":"csp_YCyz",
 "timeout":15,
@@ -222,7 +222,7 @@
 "changeable":1},
 {"key":"比特",
 "name":"🍄比特秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":3,
 "api":"csp_Bttwoo",
 "searchable":1,
@@ -230,7 +230,7 @@
 "changeable":1},
 {"key": "csp_LiteApple",
 "name": "🍎苹果秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type": 3,
 "searchable": 1,
 "quickSearch":1,
@@ -241,7 +241,7 @@
 "ext": ""},
 {"key": "csp_paopao",
 "name": "🥬菠菜秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/08015.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/08015.jar",
 "type": 3,
 "searchable": 1,
 "quickSearch":1,
@@ -252,7 +252,7 @@
 "ext": "https://yigeg.pro"},
 {"key":"索尼采集",
 "name":"🥤索尼秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":1,
 "api":"https://suoniapi.com/api.php/provide/vod/?ac=list",
 "playUrl":"",
@@ -277,7 +277,7 @@
 "泰剧"]},
 {"key":"暴风采集",
 "name":"🌪️暴风秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/fm.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":1,
 "api":"https://app.bfzyapi.com/api.php/provide/vod/",
 "playUrl":"",
@@ -300,7 +300,7 @@
 "纪录片"]},
 {"key": "csp_Kuaikan",
 "name": "💡快看秒播",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/custom_spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/custom_spider.jar",
 "type": 3,
 "api": "csp_Kuaikan",
 "searchable": 1,
@@ -308,7 +308,7 @@
 "filterable": 1},
 {"key": "厂长",
 "name": "📔厂长无广",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/1004.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/1004.jar",
 "type": 3,
 "api": "csp_NewCz",
 "timeout": 15,
@@ -327,19 +327,19 @@
 "changeable":1},
 {"key":"drpy_js_腾云驾雾",
 "name":"🇨🇳腾讯🐧视频",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/ok.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
 "type":3,
 "api":"https://d.kstore.space/download/7972/muzi/js/drpy2.min.js",
 "ext":"https://d.kstore.space/download/7972/muzi/js/腾云驾雾.js"},
 {"key":"drpy_js_奇珍异兽",
 "name":"🇨🇳爱奇🥝艺视频",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/ok.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
 "type":3,
 "api":"https://d.kstore.space/download/7972/muzi/js/drpy.min.js",
 "ext":"https://d.kstore.space/download/7972/muzi/js/奇珍异兽.js"},
 {"key":"drpy_js_百忙无果",
 "name":"🇨🇳芒果🥭视频",
-"jar":"https://codeberg.org/yiwu369/6758/raw/branch/main/jar/ok.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
 "type":3,
 "api":"https://d.kstore.space/download/7972/muzi/js/drpy.min.js",
 "ext":"https://d.kstore.space/download/7972/muzi/js/百忙无果.js"},
@@ -644,7 +644,7 @@
 "更 新"]}],
 "lives":[{"name":"👑青龙",
 "type":0,
-"url":"https://codeberg.org/yiwu369/6758/raw/branch/main/666.txt",
+"url":"https://gitee.com/yiwu369/6758/raw/master/666.txt",
 "playerType":1,
 "ua":"okhttp/3.15",
 "epg":"https://diyp10.112114.xyz/",
