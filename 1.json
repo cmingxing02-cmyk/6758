@@ -9,8 +9,20 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
+{
+"key": "ConfigCenter",
+"name": "🐲网盘配置",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_ConfigCenter",
+"searchable": 0,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
+}
+},
 {"key": "玩偶",
-"name": "🧸玩偶哥哥",
+"name": "🧸玩偶‍哥哥",
 "type": 3,
 "api": "csp_WoGG",
 "searchable": 1,
@@ -21,6 +33,48 @@
 "from": "4k|auto",
 "siteUrl": "https://www.wogg.net/",
 "danMu": "弹"}},
+{
+"key":"木偶哥哥",
+"name":"🧸木偶哥哥",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_kongbai",
+"searchable": 1,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"siteUrl": "http://mogg.top/",
+ "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+}
+},
+{
+"key":"蜡笔网盘",
+"name":"✏️蜡笔网盘",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_kongbai",
+"searchable": 1,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"siteUrl": "http://labipan.com/",
+"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+}
+},
+{
+"key": "网盘集合",
+"name": "🎁网盘集合",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_网盘集合",
+"searchable": 1,
+"filterable": 0,
+"switchable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
+"share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
+}
+},
 {"key":"贱贱",
 "name":"🧲荐片影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/cc.jar",
@@ -31,50 +85,68 @@
 "playerType":"1",
 "api":"https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
 "ext":"https://gitlab.com/fantaiying/ext/-/raw/main/jp.js"},
-{
-"key": "新6V",
-"name": "🧲新6V影视",
-"type": 3,
-"api": "csp_SixV",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"ext": "https://www.xb6v.com/"
-},
-{
-"key": "文采",
+    {
+      "key": "新6V",
+      "name": "🧲新6V影视",
+      "type": 3,
+      "api": "csp_SixV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "https://www.xb6v.com/"
+    },
+{"key": "文采",
 "name": "💮文采秒播",
 "type": 3,
 "api": "csp_Jpys",
 "playerType": 2,
 "searchable": 1,
 "quickSearch": 1,
-"changeable": 1
+"changeable": 1},
+{
+"key": "哔哩FM",
+"name": "💮哔哩哔哩",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_Bili",
+"searchable": 1,
+"changeable": 0,
+"style": {
+"type": "rect",
+"ratio": 1.433
+},
+"ext": {
+"json": "https://gitee.com/yiwu369/6758/raw/master/zx/json/bilibili.json",
+"cookie": ""
+}
 },
 {"key":"yydsys",
 "name":"🏵多多影视",
-"jar": "https://gitee.com/yiwu369/6758/raw/master/jar/pg.jar",
-"type":3,
-"api":"csp_Wobg",
-"quickSearch":1, 
-"changeable":1, 
-"filterable":1, 
-"timeout":60, 
-"ext":"https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/tokenm.json$$$https://tv.yydsys.top/$$$noproxy$$$1$$$https://gh.con.sh/https://raw.githubusercontent.com/leevi0709/one/main/lib/wogg.json"}, 
- {
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_kongbai",
+"searchable": 1,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"siteUrl": "https://tv.yydsys.top/",
+"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+ }
+ },
+{
 "key": "csp_zhizhen",
 "name": "🏵至臻4K",
-"jar": "https://gitee.com/yiwu369/6758/raw/master/朱雀/spider.jar",
-"type": 3,
-"api": "csp_Duopan",
-"filterable": 1,
-"ext": {
-"site_urls": [
-"http://mihdr.top",
-"http://mpanso.com"
-]
-}
-},
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+   "type": 3,
+    "api": "csp_kongbai",
+    "searchable": 1,
+    "changeable": 0,
+    "ext": {
+    "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+    "siteUrl": "http://mpanso.com/",
+    "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+    }
+  },
 {"key":"360_spider",
 "name":"🔰360秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
@@ -95,13 +167,13 @@
 "ext":"https://pastebin.com/raw/s6BPpuJt"},
 {"key":"南瓜",
 "name":"🎃南瓜秒播",
-"type": 3,
-"api": "csp_NanGua",
-"playerType": 2,
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 1
-},
+      "type": 3,
+      "api": "csp_NanGua",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
 {"key":"火狐",
 "name":"🦊茶杯狐",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
