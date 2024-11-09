@@ -85,16 +85,16 @@
 "playerType":"1",
 "api":"https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
 "ext":"https://gitlab.com/fantaiying/ext/-/raw/main/jp.js"},
-    {
-      "key": "新6V",
-      "name": "🧲新6V影视",
-      "type": 3,
-      "api": "csp_SixV",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "https://www.xb6v.com/"
-    },
+ {
+"key": "新6V",
+"name": "🧲新6V影视",
+"type": 3,
+"api": "csp_SixV",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": "https://www.xb6v.com/"
+ },
 {"key": "文采",
 "name": "💮文采秒播",
 "type": 3,
@@ -137,15 +137,15 @@
 "key": "csp_zhizhen",
 "name": "🏵至臻4K",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-   "type": 3,
-    "api": "csp_kongbai",
-    "searchable": 1,
-    "changeable": 0,
-    "ext": {
-    "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
-    "siteUrl": "http://mpanso.com/",
-    "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
-    }
+"type": 3,
+ "api": "csp_kongbai",
+ "searchable": 1,
+ "changeable": 0,
+ "ext": {
+ "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+ "siteUrl": "http://mpanso.com/",
+ "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+ }
   },
 {"key":"360_spider",
 "name":"🔰360秒播",
@@ -167,13 +167,13 @@
 "ext":"https://pastebin.com/raw/s6BPpuJt"},
 {"key":"南瓜",
 "name":"🎃南瓜秒播",
-      "type": 3,
-      "api": "csp_NanGua",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
+"type": 3,
+"api": "csp_NanGua",
+"playerType": 2,
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 1
+ },
 {"key":"火狐",
 "name":"🦊茶杯狐",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
@@ -324,26 +324,26 @@
 "searchable":1,
 "quickSearch":1,
 "changeable":1},
-   {
-      "key": "速播",
-      "name": "⏮️速播影视",
-      "type": 3,
-      "api": "csp_AppSx",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytPprjXXepEhRI1g+FIGqkCgBFA="
-    },
-    {
-      "key": "木星",
-      "name": "🌞木星影视",
-      "type": 3,
-      "api": "csp_AppSx",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "FbjDcUxPqpfNr0QF4QvE6sExbctTGI9OTT9b/fj1hQEfFo3ZpT7IjxyVo6ytU3boJSbS02op2WA9SGNlCJpscUJASIjSk1eTbWgFj3BY0O58XL66c3hoMFG1cCcjgoux+ibEY4c2WZ85pgVQ9BW3RV1NZ7a2+xJHJdcafyUM"
-    },
+{
+"key": "速播",
+"name": "⏮️速播影视",
+"type": 3,
+"api": "csp_AppSx",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 1,
+"ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytPprjXXepEhRI1g+FIGqkCgBFA="
+ },
+ {
+"key": "木星",
+"name": "🌞木星影视",
+"type": 3,
+"api": "csp_AppSx",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 1,
+"ext": "FbjDcUxPqpfNr0QF4QvE6sExbctTGI9OTT9b/fj1hQEfFo3ZpT7IjxyVo6ytU3boJSbS02op2WA9SGNlCJpscUJASIjSk1eTbWgFj3BY0O58XL66c3hoMFG1cCcjgoux+ibEY4c2WZ85pgVQ9BW3RV1NZ7a2+xJHJdcafyUM"
+ },
 {"key":"drpy_js_腾云驾雾",
 "name":"🇨🇳腾讯🐧视频",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
@@ -661,7 +661,7 @@
 "regex":["最 新",
 "直 播",
 "更 新"]}],
-"lives":[{"name":"👑青龙",
+"lives":[{"name":"👑青龙TV",
 "type":0,
 "url":"https://codeberg.org/yiwu369/6758/raw/branch/main/666.txt",
 "playerType":1,
