@@ -326,7 +326,7 @@
 "changeable":1},
    {
       "key": "速播",
-      "name": "⏮️速播┃多线",
+      "name": "⏮️速播影视",
       "type": 3,
       "api": "csp_AppSx",
       "searchable": 1,
