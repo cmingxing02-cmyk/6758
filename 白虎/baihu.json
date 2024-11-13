@@ -1,10 +1,10 @@
 {
-  "spider": "https://gitee.com/yiwu369/6758/raw/master/jar/999.jar",
+  "spider": "https://codeberg.org/33137585/6758/raw/branch/master/jar/999.jar",
   "lives": [
     {
       "name":"白虎",
 "type":0,
-"url":"https://codeberg.org/yiwu369/6758/raw/branch/main/FL.txt",
+"url":"https://codeberg.org/33137585/6758/raw/branch/master/FL.txt",
 "playerType":1,
 "ua":"okhttp/3.15",
 "epg":"https://diyp10.112114.xyz/",
