@@ -12,13 +12,13 @@
 {
 "key": "ConfigCenter",
 "name": "🐲网盘配置",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_ConfigCenter",
 "searchable": 0,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
+"commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/json/peizhi.json"
 }
 },
 {"key": "玩偶",
@@ -36,43 +36,43 @@
 {
 "key":"木偶哥哥",
 "name":"🧸木偶哥哥",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/peizhi.json",
 "siteUrl": "http://mogg.top/",
- "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+ "filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
 }
 },
 {
 "key":"蜡笔网盘",
 "name":"✏️蜡笔网盘",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/peizhi.json",
 "siteUrl": "http://labipan.com/",
-"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+"filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
 }
 },
 {
 "key": "网盘集合",
 "name": "🎁网盘集合",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_网盘集合",
 "searchable": 1,
 "filterable": 0,
 "switchable": 0,
 "ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
-"share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
+"commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/json/peizhi.json",
+"share": "https://codeberg.org/33137585/6758/raw/branch/master/zx/json/网盘集合.json"
 }
 },
 {"key":"贱贱",
@@ -106,7 +106,7 @@
 {
 "key": "哔哩FM",
 "name": "💮哔哩哔哩",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_Bili",
 "searchable": 1,
@@ -116,35 +116,35 @@
 "ratio": 1.433
 },
 "ext": {
-"json": "https://gitee.com/yiwu369/6758/raw/master/zx/json/bilibili.json",
+"json": "https://codeberg.org/33137585/6758/raw/branch/master/zx/json/bilibili.json",
 "cookie": ""
 }
 },
 {"key":"yydsys",
 "name":"🏵多多影视",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
 "api": "csp_kongbai",
 "searchable": 1,
 "changeable": 0,
 "ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/peizhi.json",
 "siteUrl": "https://tv.yydsys.top/",
-"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+"filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
  }
  },
 {
 "key": "csp_zhizhen",
 "name": "🏵至臻4K",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
 "type": 3,
  "api": "csp_kongbai",
  "searchable": 1,
  "changeable": 0,
  "ext": {
- "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+ "commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/peizhi.json",
  "siteUrl": "http://mpanso.com/",
- "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+ "filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
  }
   },
 {"key":"360_spider",
