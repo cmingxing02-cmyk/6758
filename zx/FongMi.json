@@ -78,19 +78,6 @@
       }
     },
     {
-      "key": "玩偶 | 蜡笔",
-      "name": "玩偶 | 蜡笔",
-      "type": 3,
-      "api": "csp_kongbai",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "commonConfig": "./json/peizhi.json",
-        "siteUrl": "http://labipan.com/",
-        "filter": "./json/wogg.json"
-      }
-    },
-    {
       "key": "玩偶 | 木偶",
       "name": "玩偶 | 木偶",
       "type": 3,
