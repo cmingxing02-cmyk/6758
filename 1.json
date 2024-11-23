@@ -134,20 +134,6 @@
 "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
  }
  },
-{
-"key": "csp_zhizhen",
-"name": "🏵至臻4K",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
- "api": "csp_kongbai",
- "searchable": 1,
- "changeable": 0,
- "ext": {
- "commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
- "siteUrl": "http://mpanso.com/",
- "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
- }
-  },
 {"key":"360_spider",
 "name":"🔰360秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
