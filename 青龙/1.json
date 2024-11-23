@@ -130,20 +130,6 @@
 "filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
  }
  },
-{
-"key": "csp_zhizhen",
-"name": "🏵至臻4K",
-"jar":"https://codeberg.org/33137585/6758/raw/branch/master/zx/custom_spider.jar",
-"type": 3,
- "api": "csp_kongbai",
- "searchable": 1,
- "changeable": 0,
- "ext": {
- "commonConfig": "https://codeberg.org/33137585/6758/raw/branch/master/zx/peizhi.json",
- "siteUrl": "http://mpanso.com/",
- "filter": "https://codeberg.org/33137585/6758/raw/branch/master/zx/wogg.json"
- }
-  },
 {"key":"360_spider",
 "name":"🔰360秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
