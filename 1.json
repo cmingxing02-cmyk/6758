@@ -10,44 +10,6 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
-{
-"key": "ConfigCenter",
-"name": "🐲网盘配置",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_ConfigCenter",
-"searchable": 0,
-"changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
-}
-},
-{"key": "玩偶",
-"name": "🧸玩偶‍哥哥",
-"type": 3,
-"api": "csp_WoGG",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"ext": {
-"Cloud-drive": "tvfan/Cloud-drive.txt",
-"from": "4k|auto",
-"siteUrl": "https://www.wogg.net/",
-"danMu": "弹"}},
-{
-"key":"木偶哥哥",
-"name":"🧸木偶哥哥",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_kongbai",
-"searchable": 1,
-"changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
-"siteUrl": "http://www.mogg.top/",
- "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
-}
-},
  {
 "key": "木星",
 "name": "🌞木星影视",
@@ -58,20 +20,6 @@
 "changeable": 1,
 "ext": "FbjDcUxPqpfNr0QF4QvE6sExbctTGI9OTT9b/fj1hQEfFo3ZpT7IjxyVo6ytU3boJSbS02op2WA9SGNlCJpscUJASIjSk1eTbWgFj3BY0O58XL66c3hoMFG1cCcjgoux+ibEY4c2WZ85pgVQ9BW3RV1NZ7a2+xJHJdcafyUM"
  },
-{
-"key": "网盘集合",
-"name": "🎁网盘集合",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_网盘集合",
-"searchable": 1,
-"filterable": 0,
-"switchable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
-"share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
-}
-},
 {"key":"贱贱",
 "name":"🧲荐片影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/cc.jar",
@@ -117,19 +65,6 @@
 "cookie": ""
 }
 },
-{"key":"yydsys",
-"name":"🏵多多影视",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_kongbai",
-"searchable": 1,
-"changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
-"siteUrl": "https://tv.yydsys.top/",
-"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
- }
- },
 {"key":"360_spider",
 "name":"🔰360秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Hk.jar",
