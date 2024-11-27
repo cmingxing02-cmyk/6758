@@ -281,16 +281,6 @@
 "changeable": 1,
 "ext": "https://www.czzy77.com/"
 },
-{
-"key": "速播",
-"name": "⏮️速播影视",
-      "type": 3,
-      "api": "csp_AppSx",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytO6"
-    },
 {"key":"drpy_js_腾云驾雾",
 "name":"🇨🇳腾讯🐧视频",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
