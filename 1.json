@@ -1,5 +1,5 @@
-﻿{
-"spider": "./fan.txt",
+{
+"spider": "./青龙/fan.txt",
 "wallpaper": "https://深色壁纸.xxooo.cf/",
 "logo": "https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
@@ -10,18 +10,6 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
-{
-"key": "ConfigCenter",
-"name": "🐲网盘配置",
-"jar":"./custom_spider.jar",
-"type": 3,
-"api": "csp_ConfigCenter",
-"searchable": 0,
-"changeable": 0,
-"ext": {
-"commonConfig": "./peizhi.json"
-}
-},
 {"key": "玩偶",
 "name": "🧸玩偶‍哥哥",
 "type": 3,
@@ -34,20 +22,6 @@
 "from": "4k|auto",
 "siteUrl": "https://www.wogg.net/",
 "danMu": "弹"}},
-{
-"key":"木偶哥哥",
-"name":"🧸木偶哥哥",
-"jar":"./custom_spider.jar",
-"type": 3,
-"api": "csp_kongbai",
-"searchable": 1,
-"changeable": 0,
-"ext": {
-"commonConfig": "./peizhi.json",
-"siteUrl": "http://www.mogg.top/",
- "filter": "./wogg.json"
-}
-},
  {
 "key": "木星",
 "name": "🌞木星影视",
@@ -61,20 +35,20 @@
 {
 "key": "网盘集合",
 "name": "🎁网盘集合",
-"jar":"./custom_spider.jar",
+"jar":"./jar/custom_spider.jar",
 "type": 3,
 "api": "csp_网盘集合",
 "searchable": 1,
 "filterable": 0,
 "switchable": 0,
 "ext": {
-"commonConfig": "./peizhi.json",
-"share": "./网盘集合.json"
+"commonConfig": "./jar/peizhi.json",
+"share": "./jar/网盘集合.json"
 }
 },
 {"key":"贱贱",
 "name":"🧲荐片影视",
-"jar":"./cc.jar",
+"jar":"./jar/cc.jar",
 "type":3,
 "searchable":1,
 "quickSearch":1,
@@ -103,7 +77,7 @@
 {
 "key": "哔哩FM",
 "name": "💮哔哩哔哩",
-"jar":"./custom_spider.jar",
+"jar":"./jar/custom_spider.jar",
 "type": 3,
 "api": "csp_Bili",
 "searchable": 1,
@@ -113,7 +87,7 @@
 "ratio": 1.433
 },
 "ext": {
-"json": "./bilibili.json",
+"json": "./jar/bilibili.json",
 "cookie": ""
 }
 },
