@@ -705,9 +705,6 @@ HZTV-2,http://ct.whosayssowhat.top:4022/udp/239.77.1.233:5146$广东汕头
 佛山综合,http://ct.whosayssowhat.top:4022/udp/239.253.43.57:5146$广东汕头
 东莞新闻综合,http://ct.whosayssowhat.top:4022/udp/239.253.43.104:5146$广东汕头
 
-汕头综合,http://www.zzlag.top:9087/tsfile/live/1002_1.m3u8?key=txiptv
-汕头经济生活,http://www.zzlag.top:9087/tsfile/live/1003_1.m3u8?key=txiptv
-汕头文旅体育,http://www.zzlag.top:9087/tsfile/live/1004_1.m3u8?key=txiptv
 
 笃庆堂,#genre#
 
@@ -716,8 +713,6 @@ HZTV-2,http://ct.whosayssowhat.top:4022/udp/239.77.1.233:5146$广东汕头
 03请神迎灯,https://pan.xccld.icu/f/M2AC6/003-%E8%AF%B7%E7%A5%9E%E3%80%81%E8%BF%8E%E7%81%AF%E3%80%81%E4%BB%99%E5%A7%AC%E6%8E%A5%E5%AD%90.mp4
 04进祠晋主,https://pan.xccld.icu/f/APRFv/004-%E4%B8%83%E6%9C%88%E5%8D%81%E4%B8%83%E6%97%A5%E8%BF%9B%E7%A5%A0%E6%99%8B%E4%B8%BB%E4%BB%AA%E5%BC%8F.mp4
 05庆典仪式,https://pan.xccld.icu/f/qbjuk/005-%E5%BA%86%E5%85%B8%E4%BB%AA%E5%BC%8F.mp4
-
-
 
 
 
