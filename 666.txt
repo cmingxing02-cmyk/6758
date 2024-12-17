@@ -38,25 +38,6 @@ CCTV-15,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4285&tk=97475bb89d45
 CCTV-16,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1040&tk=97475bb89d45
 CCTV-17,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=7664&tk=97475bb89d45
 
-CCTV-1,http://182.92.109.190:1668/72/72.php?id=CCTV1
-CCTV-2,http://182.92.109.190:1668/72/72.php?id=CCTV2
-CCTV-3,http://182.92.109.190:1668/72/72.php?id=cctv3
-CCTV-4,http://182.92.109.190:1668/72/72.php?id=cctv4
-CCTV-5,http://182.92.109.190:1668/72/72.php?id=cctv5
-CCTV-5+,http://182.92.109.190:1668/72/72.php?id=cctv5p
-CCTV-6,http://182.92.109.190:1668/72/72.php?id=cctv6
-CCTV-7,http://182.92.109.190:1668/72/72.php?id=cctv7
-CCTV-8,http://182.92.109.190:1668/72/72.php?id=cctv8
-CCTV-9,http://182.92.109.190:1668/72/72.php?id=cctv9
-CCTV-10,http://182.92.109.190:1668/72/72.php?id=cctv10
-CCTV-11,http://182.92.109.190:1668/72/72.php?id=cctv11
-CCTV-12,http://182.92.109.190:1668/72/72.php?id=cctv12
-CCTV-13,http://182.92.109.190:1668/72/72.php?id=cctv13
-CCTV-14,http://182.92.109.190:1668/72/72.php?id=cctv14
-CCTV-15,http://182.92.109.190:1668/72/72.php?id=cctv15
-CCTV-16,http://182.92.109.190:1668/72/72.php?id=cctv16
-CCTV-17,http://182.92.109.190:1668/72/72.php?id=cctv17
-
 CCTV-1综合,http://171.120.200.65:8084/rtp/226.0.2.153:9136$IPV4
 CCTV-2财经,http://171.120.200.65:8084/rtp/226.0.2.154:9144$IPV4
 CCTV-3综艺,http://171.120.200.65:8084/rtp/226.0.2.208:9576$IPV4
