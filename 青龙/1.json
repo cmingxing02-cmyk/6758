@@ -14,12 +14,14 @@
 "key": "ConfigCenter",
 "name": "🐲网盘配置",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_ConfigCenter",
-"searchable": 0,
-"changeable": 0,
-"ext": {"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
-}},
+"type":3,
+"api":"csp_ConfigCenter",
+"searchable":0,
+"changeable":0,
+"ext":{
+"commonConfig":"./peizhi.json"
+}
+},
 {"key": "玩偶",
 "name": "🧸玩偶‍哥哥",
 "type": 3,
@@ -36,37 +38,38 @@
 "key":"木偶哥哥",
 "name":"🧸木偶哥哥",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_kongbai",
-"searchable": 1,
-"changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
-"siteUrl": "http://www.mogg.top/",
- "filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+"type":3,
+"api":"csp_kongbai",
+"searchable":1,
+"changeable":0,
+"ext":{
+"commonConfig":"./peizhi.json",
+"siteUrl":"http://www.mogg.top/",
+"filter":"./wogg.json"
 }
 },
- {
-"key": "木星",
-"name": "🌞木星影视",
-"type": 3,
-"api": "csp_AppSx",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 1,
-"ext": "FbjDcUxPqpfNr0QF4QvE6sExbctTGI9OTT9b/fj1hQEfFo3ZpT7IjxyVo6ytU3boJSbS02op2WA9SGNlCJpscUJASIjSk1eTbWgFj3BY0O58XL66c3hoMFG1cCcjgoux+ibEY4c2WZ85pgVQ9BW3RV1NZ7a2+xJHJdcafyUM"
- },
+{
+"key":"木星",
+"name":"🌞木星影视",
+"type":3,
+"api":"csp_AppSx",
+"searchable":1,
+"quickSearch":1,
+"changeable":1,
+"ext":"FbjDcUxPqpfNr0QF4QvE6sExbctTGI9OTT9b/fj1hQEfFo3ZpT7IjxyVo6ytU3boJSbS02op2WA9SGNlCJpscUJASIjSk1eTbWgFj3BY0O58XL66c3hoMFG1cCcjgoux+ibEY4c2WZ85pgVQ9BW3RV1NZ7a2+xJHJdcafyUM"
+},
 {
 "key": "网盘集合",
 "name": "🎁网盘集合",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_网盘集合",
-"searchable": 1,
-"filterable": 0,
-"switchable": 0,
-"ext": {"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
-"share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
+"type":3,
+"api":"csp_网盘集合",
+"searchable":1,
+"filterable":0,
+"switchable":0,
+"ext":{
+"commonConfig":"./peizhi.json",
+"share":"./网盘集合.json"
 }
 },
 {"key":"贱贱",
