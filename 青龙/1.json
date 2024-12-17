@@ -281,6 +281,18 @@
 "changeable": 1,
 "ext": "https://www.czzy77.com/"
 },
+{
+          "key": "js_星芽短剧",
+                "name": "🎦星芽短剧",
+                "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/spo.jar",
+                      "type": 3,
+                            "searchable": 1,
+                                  "quickSearch": 1,
+                                        "filterable": 1,
+                                              "api": "./drpy_libs/drpy2.min.js",
+                                                    "ext": "./drpy_js/星芽短剧[优].js"
+},
+}
 {"key":"drpy_js_腾云驾雾",
 "name":"🇨🇳腾讯🐧视频",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
