@@ -18,10 +18,8 @@
 "api": "csp_ConfigCenter",
 "searchable": 0,
 "changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
-}
-},
+"ext": {"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json"
+}},
 {"key": "玩偶",
 "name": "🧸玩偶‍哥哥",
 "type": 3,
@@ -67,8 +65,7 @@
 "searchable": 1,
 "filterable": 0,
 "switchable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
+"ext": {"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/json/peizhi.json",
 "share": "https://gitee.com/yiwu369/6758/raw/master/zx/json/网盘集合.json"
 }
 },
@@ -207,12 +204,12 @@
 "ext": ""},
 {"key": "糯米",
 "name": "🥬菠菜秒播",
-      "type": 3,
-      "api": "csp_Nmyswv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
+"type": 3,
+"api": "csp_Nmyswv",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 1
+},
 {"key":"索尼采集",
 "name":"🥤索尼秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
@@ -271,17 +268,15 @@
 "changeable": 1,
 "ext": "https://www.czzy77.com/"
 },
-{
-          "key": "js_星芽短剧",
-                "name": "🎦星芽短剧",
-                "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/spo.jar",
-                      "type": 3,
-                            "searchable": 1,
-                                  "quickSearch": 1,
-                                        "filterable": 1,
-                                              "api": "./drpy_libs/drpy2.min.js",
-                                                    "ext": "./drpy_js/星芽短剧[优].js"
-},
+{"key": "js_星芽短剧",
+"name": "🎦星芽短剧",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/spo.jar",
+"type": 3,
+"searchable": 1,
+"quickSearch": 1,
+"filterable": 1,
+"api": "./drpy_libs/drpy2.min.js",
+"ext": "./drpy_js/星芽短剧[优].js"},
 {"key":"push_agent",
 "name":"📱手机推送",
 "type":3,
@@ -305,9 +300,7 @@
 "api":"csp_kanqiu926",
 "searchable":0,
 "changeable":0,
-"style":{
-"type":"list"
-}
+"style":{"type":"list"}
 },
 {
 "key":"88看球",
