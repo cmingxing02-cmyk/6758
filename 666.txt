@@ -19,24 +19,24 @@ CCTV-15音乐,http://[2409:8087:74d9:21::9]:80/270000001128/9900000512/index.m3u
 CCTV-16奥林匹克,http://[2409:8087:74d9:21::9]:80/270000001128/9900000016/index.m3u8$IPV6
 CCTV-17农业农村,http://[2409:8087:74d9:21::9]:80/270000001128/9900000513/index.m3u8$IPV6
 
-CCTV-1,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1455&tk=97475bb89d45
-CCTV-2,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6433&tk=97475bb89d45
-CCTV-3,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1727&tk=97475bb89d45
-CCTV-4,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2314&tk=97475bb89d45
-CCTV-5,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5471&tk=97475bb89d45
-CCTV-5+,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5590&tk=97475bb89d45
-CCTV-6,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=3678&tk=97475bb89d45
-CCTV-7,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1385&tk=97475bb89d45
-CCTV-8,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6233&tk=97475bb89d45
-CCTV-9,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5955&tk=97475bb89d45
-CCTV-10,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=9709&tk=97475bb89d45
-CCTV-11,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=3546&tk=97475bb89d45
-CCTV-12,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1799&tk=97475bb89d45
-CCTV-13,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2185&tk=97475bb89d45
-CCTV-14,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6875&tk=97475bb89d45
-CCTV-15,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4285&tk=97475bb89d45
-CCTV-16,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1040&tk=97475bb89d45
-CCTV-17,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=7664&tk=97475bb89d45
+CCTV-1综合,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1455&tk=97475bb89d45
+CCTV-2财经,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6433&tk=97475bb89d45
+CCTV-3综艺,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1727&tk=97475bb89d45
+CCTV-4中文国际,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2314&tk=97475bb89d45
+CCTV-5体育,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5471&tk=97475bb89d45
+CCTV-5+体育赛事,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5590&tk=97475bb89d45
+CCTV-6电影,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=3678&tk=97475bb89d45
+CCTV-7国防军事,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1385&tk=97475bb89d45
+CCTV-8电视剧,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6233&tk=97475bb89d45
+CCTV-9纪录,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=5955&tk=97475bb89d45
+CCTV-10科教,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=9709&tk=97475bb89d45
+CCTV-11戏曲,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=3546&tk=97475bb89d45
+CCTV-12社会与法,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1799&tk=97475bb89d45
+CCTV-13新闻,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2185&tk=97475bb89d45
+CCTV-14少儿,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6875&tk=97475bb89d45
+CCTV-15音乐,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4285&tk=97475bb89d45
+CCTV-16奥林匹克,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1040&tk=97475bb89d45
+CCTV-17农业农村,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=7664&tk=97475bb89d45
 
 CCTV-1综合,http://171.120.200.65:8084/rtp/226.0.2.153:9136$IPV4
 CCTV-2财经,http://171.120.200.65:8084/rtp/226.0.2.154:9144$IPV4
@@ -56,19 +56,11 @@ CCTV-14少儿,http://171.120.200.65:8084/rtp/226.0.2.166:9240$IPV4
 CCTV-15音乐,http://171.120.200.65:8084/rtp/226.0.2.32:8168$IPV4
 CCTV-16奥林匹克,http://171.120.200.65:8084/rtp/226.0.2.169:9264$IPV4
 CCTV-17农业农村,http://171.120.200.65:8084/rtp/226.0.2.170:9272$IPV4
-CHC家庭影院,http://171.120.200.65:8084/rtp/226.0.2.240:9820$IPV4
-CHC影迷电影,http://171.120.200.65:8084/rtp/226.0.2.93:8004$IPV4
-CHC动作电影,http://171.120.200.65:8084/rtp/226.0.2.94:8012$IPV4
 
-CHC影迷电影,http://php.jdshipin.com/TVOD/iptv.php?id=chcymdy$IPV4
-CHC动作电影,http://php.jdshipin.com/TVOD/iptv.php?id=chcdzdy$IPV4
-CHC家庭影院,http://php.jdshipin.com/TVOD/iptv.php?id=chcjtyy$IPV4
 CHC动作电影,http://ds920.dsmynas.net:5555/rtp/226.0.2.94:8012%24%E5%B1%B1%E8%A5%BFuni2+$IPV4
 CHC家庭影院,http://ds920.dsmynas.net:5555/rtp/226.0.2.240:9820%24%E5%B1%B1%E8%A5%BFuni2+$IPV4
 CHC影迷电影,http://ds920.dsmynas.net:5555/rtp/226.0.2.93:8004%24%E5%B1%B1%E8%A5%BFuni2+$IPV4
-CHC动作电影,http://59.51.113.18:18888/udp/239.76.252.243:9000$IPV4
-CHC家庭影院,http://59.51.113.18:18888/udp/239.76.252.241:9000$IPV4
-CHC影迷电影,http://59.51.113.18:18888/udp/239.76.252.242:9000$IPV4
+
 
 CCTV-1综合,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8$IPV6
 CCTV-2财经,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8$IPV6
