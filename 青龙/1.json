@@ -10,7 +10,45 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
- {
+{
+"key": "ConfigCenter",
+"name": "🐲网盘配置",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type":3,
+"api":"csp_ConfigCenter",
+"searchable":0,
+"changeable":0,
+"ext":{
+"commonConfig":"./peizhi.json"
+}
+},
+{"key": "玩偶",
+"name": "🧸玩偶‍哥哥",
+"type": 3,
+"api": "csp_WoGG",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+"Cloud-drive": "tvfan/Cloud-drive.txt",
+"from": "4k|auto",
+"siteUrl": "https://www.wogg.net/",
+"danMu": "弹"}},
+{
+"key":"木偶哥哥",
+"name":"🧸木偶哥哥",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type":3,
+"api":"csp_kongbai",
+"searchable":1,
+"changeable":0,
+"ext":{
+"commonConfig":"./peizhi.json",
+"siteUrl":"http://www.mogg.top/",
+"filter":"./wogg.json"
+}
+},
+{
 "key": "木星",
 "name": "🌞木星影视",
 "type": 3,
