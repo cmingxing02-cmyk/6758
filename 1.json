@@ -130,6 +130,17 @@
 "filterable": 1,
 "api": "./drpy_libs/drpy2.min.js",
 "ext": "./drpy_js/星芽短剧[优].js"},
+    {
+      "key": "原创",
+      "name": "☀原创不卡",
+      "type": 3,
+      "api": "csp_YCyz",
+      "timeout": 15,
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
 {"key":"比特",
 "name":"🍄比特秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
@@ -233,7 +244,7 @@
 "ratio":3.8}},
 {
 "key":"926看球",
-"name":"⚽926┃看球",
+"name":"⚽926看球",
 "type":3,
 "api":"csp_kanqiu926",
 "searchable":0,
@@ -242,6 +253,17 @@
 "type":"list"
 }
 },
+    {
+      "key": "88看球",
+      "name": "⚽88看球",
+      "type": 3,
+      "api": "csp_Sir88",
+      "searchable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
+    },
 {"key":"纸条",
 "name":"❇️纸条搜索",
 "type":3,
