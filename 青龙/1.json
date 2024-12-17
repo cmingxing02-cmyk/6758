@@ -48,6 +48,19 @@
 "filter":"./wogg.json"
 }
 },
+{"key":"yydsys",
+"name":"🏵多多影视",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"type": 3,
+"api": "csp_kongbai",
+"searchable": 1,
+"changeable": 0,
+"ext": {
+"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
+"siteUrl": "https://tv.yydsys.top/",
+"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
+ }
+ },
 {
 "key": "木星",
 "name": "🌞木星影视",
