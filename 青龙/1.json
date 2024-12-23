@@ -4,7 +4,7 @@
 "wallpaper": "https://深色壁纸.xxooo.cf/",
 "sites":[
 {"key":"豆豆",
-"name":"🐲青龙推荐",
+"name":"👑神州推荐",
 "type":3,
 "api":"csp_DouDou",
 "searchable":0,
@@ -12,7 +12,7 @@
 "filterable":0},
 {
 "key": "ConfigCenter",
-"name": "🐲网盘配置",
+"name": "👑网盘配置",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
 "type":3,
 "api":"csp_ConfigCenter",
