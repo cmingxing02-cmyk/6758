@@ -264,7 +264,7 @@
 },
 {
   "key": "糯米",
-  "name": "🍓糯米┃秒播",
+  "name": "🍓糯米秒播",
   "type": 3,
   "api": "csp_Nmyswv",
   "searchable": 1,
@@ -273,7 +273,7 @@
 },
 {
   "key": "zxzj",
-  "name": "🍊在线┃秒播",
+  "name": "🍊在线秒播",
   "type": 3,
   "api": "csp_Zxzj",
   "timeout": 15,
@@ -284,7 +284,7 @@
 },
 {
   "key": "虎牙直播js",
-  "name": "🐯虎牙┃直播",
+  "name": "🐯虎牙直播",
   "type": 3,
   "api": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.js",
   "ext": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/huya2.js",
@@ -299,7 +299,7 @@
 },
 {
   "key": "斗鱼js",
-  "name": "🐟斗鱼┃直播",
+  "name": "🐟斗鱼直播",
   "type": 3,
   "api": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
   "ext": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
@@ -314,7 +314,7 @@
 },
 {
   "key": "有声小说js",
-  "name": "🎧有声┃小说",
+  "name": "🎧有声小说",
   "type": 3,
   "api": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
   "ext": "https://ghgo.xyz/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/有声小说吧.js",
@@ -365,7 +365,7 @@
 },
 {
   "key": "抠搜",
-  "name": "🍄抠抠┃搜搜",
+  "name": "❇️抠抠┃搜搜",
   "type": 3,
   "api": "csp_KkSs",
   "searchable": 1,
@@ -378,7 +378,7 @@
 },
 {
   "key": "UC",
-  "name": "🌈优汐┃搜搜",
+  "name": "❇️优汐┃搜搜",
   "type": 3,
   "api": "csp_UuSs",
   "searchable": 1,
