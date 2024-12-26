@@ -205,12 +205,12 @@
 "ext": ""},
 {"key": "糯米",
 "name": "🥬菠菜秒播",
-      "type": 3,
-      "api": "csp_Nmyswv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
+"type": 3,
+"api": "csp_Nmyswv",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 1
+},
 {"key":"索尼采集",
 "name":"🥤索尼秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
