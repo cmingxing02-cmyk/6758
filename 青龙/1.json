@@ -77,6 +77,23 @@
 ]
 }
 },
+    {
+      "key": "夸克至臻弹幕",
+      "name": "🌷至臻夸克",
+      "jar":"https://gitee.com/PizazzXS/four-d/raw/master/spider.txt",
+      "type": 3,
+      "api": "csp_Wobg",
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "ext": {
+        "token": "http://127.0.0.1:9978/file/TVBox/token.txt",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/quark.txt",
+        "uc_cookie": "http://127.0.0.1:9978/file/TVBox/uc.txt",
+        "site": "https://xiaomiai.site",
+        "danmu": true
+      }
+    },
 {"key":"yydsys",
 "name":"🏵多多影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
