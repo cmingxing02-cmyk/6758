@@ -35,38 +35,13 @@
 "siteUrl": "https://www.wogg.net/",
 "danMu": "弹"}},
     {
-      "key": "夸克白嫖弹幕",
-      "name": "🥋白嫖4K",
-      "jar":"https://gitee.com/PizazzXS/four-d/raw/master/spider.txt",
+      "key": "drpy_js_豆瓣",
+      "name": "💥虎斑UC",
+      "jar":"https://gitee.com/zj521jj/little-tiger-spot/raw/master/spider.txt",
       "type": 3,
-      "api": "csp_Wobg",
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "ext": {
-        "token": "http://127.0.0.1:9978/file/TVBox/token.txt",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/quark.txt",
-        "uc_cookie": "http://127.0.0.1:9978/file/TVBox/uc.txt",
-        "site": "https://smdyo.top",
-        "danmu": true
-      }
-    },
-{
-"key": "虎斑",
-"name":"💥虎斑UC",
-"jar":"https://pan.xccld.icu/f/qK5Hk/spider.jar",
-"type": 3,
-"api": "csp_Wobg",
-"quickSearch": 1,
-"changeable": 1,
-"filterable": 1,
-"ext": {
-"token": "http://127.0.0.1:9978/file/TVBox/token.txt",
-"cookie": "http://127.0.0.1:9978/file/TVBox/quark.txt",
-"uc_cookie": "http://127.0.0.1:9978/file/TVBox/uc.txt",
-"site": "http://wp.huban.xyz",
-"danmu": true}
-},                                                                           
+      "api": "https://gitee.com/zj521jj/little-tiger-spot/raw/master/drpy_libs/drpy2.min.js",
+      "ext": "http://60.211.124.23:10101/tvbox/js/gyi.php?key=7894561232&id=豆瓣"
+    },                                                                       
 {"key": "csp_UC",
 "name": "🍚小米UC",
 "type": 3,
@@ -111,19 +86,6 @@
         "danmu": true
       }
     },
-{"key":"yydsys",
-"name":"🏵多多影视",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
-"type": 3,
-"api": "csp_kongbai",
-"searchable": 1,
-"changeable": 0,
-"ext": {
-"commonConfig": "https://gitee.com/yiwu369/6758/raw/master/zx/peizhi.json",
-"siteUrl": "https://tv.yydsys.top/",
-"filter": "https://gitee.com/yiwu369/6758/raw/master/zx/wogg.json"
- }
- },
 {
 "key": "木星",
 "name": "🌞木星影视",
@@ -242,19 +204,16 @@
 "searchable":1,
 "quickSearch":1,
 "changeable":1},
-{"key": "csp_LiteApple",
+{"key": "苹果",
 "name": "🍎苹果秒播",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
-"type": 3,
-"searchable": 1,
-"quickSearch":1,
-"changeable": 1,
-"api": "csp_LiteApple",
-"playerType": 1,
-"filterable": 1,
-"ext": ""},
+      "type": 3,
+      "api": "csp_LiteApple",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
 {"key": "糯米",
-"name": "🥬菠菜秒播",
+"name": "🍓糯米秒播",
 "type": 3,
 "api": "csp_Nmyswv",
 "searchable": 1,
