@@ -33,15 +33,7 @@
 "Cloud-drive": "tvfan/Cloud-drive.txt",
 "from": "4k|auto",
 "siteUrl": "https://www.wogg.net/",
-"danMu": "弹"}},
-    {
-      "key": "drpy_js_豆瓣",
-      "name": "💥虎斑UC",
-      "jar":"https://gitee.com/zj521jj/little-tiger-spot/raw/master/spider.txt",
-      "type": 3,
-      "api": "https://gitee.com/zj521jj/little-tiger-spot/raw/master/drpy_libs/drpy2.min.js",
-      "ext": "http://60.211.124.23:10101/tvbox/js/gyi.php?key=7894561232&id=豆瓣"
-    },                                                                       
+"danMu": "弹"}},                                                           
 {"key": "csp_UC",
 "name": "🍚小米UC",
 "type": 3,
