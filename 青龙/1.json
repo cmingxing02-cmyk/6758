@@ -10,6 +10,37 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
+{
+    "key":"Wexconfig",
+    "name":"👑配置token",
+    "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1735807006998/wex.txt",
+    "type":3,
+    "api":"csp_Wexconfig",
+    "searchable":0,
+    "changeable":0,
+    "indexs":0
+},
+}
+{
+    "key":"Wexmuougg",
+    "name":"🧸木偶UC",
+    "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1735807006998/wex.txt",
+    "type":3,
+    "api":"csp_Wexmuougg",
+    "searchable":1,
+    "changeable":1
+},
+{
+    "key":"Wexzhizhen",
+    "name":"💥至臻夸克",
+    "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1735807006998/wex.txt",
+    "type":3,
+    "api":"csp_Wexzhizhen",
+    "searchable":1,
+    "changeable":1
+},
+}
+}
 {"key": "玩偶",
 "name": "🧸玩偶‍哥哥",
 "type": 3,
@@ -49,23 +80,6 @@
 ]
 }
 },
-    {
-      "key": "夸克至臻弹幕",
-      "name": "🌷至臻夸克",
-      "jar":"https://gitee.com/PizazzXS/four-d/raw/master/spider.txt",
-      "type": 3,
-      "api": "csp_Wobg",
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "ext": {
-        "token": "http://127.0.0.1:9978/file/TVBox/token.txt",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/quark.txt",
-        "uc_cookie": "http://127.0.0.1:9978/file/TVBox/uc.txt",
-        "site": "https://xiaomiai.site",
-        "danmu": true
-      }
-    },
 {
 "key": "木星",
 "name": "🌞木星影视",
