@@ -13,7 +13,7 @@
 {
 "key": "ConfigCenter",
 "name": "👑网盘配置",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"./customspider.jar",
 "type":3,
 "api":"csp_ConfigCenter",
 "searchable":0,
