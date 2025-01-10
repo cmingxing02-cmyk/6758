@@ -10,18 +10,6 @@
 "searchable":0,
 "quickSearch":0,
 "filterable":0},
-{
-"key": "ConfigCenter",
-"name": "👑网盘配置",
-"jar":"./customspider.jar",
-"type":3,
-"api":"csp_ConfigCenter",
-"searchable":0,
-"changeable":0,
-"ext":{
-"commonConfig":"./peizhi.json"
-}
-},
 {"key": "玩偶",
 "name": "🧸玩偶‍哥哥",
 "type": 3,
