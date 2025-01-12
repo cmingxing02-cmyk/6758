@@ -100,7 +100,7 @@
     },
     {
       "key": "hipy_js_低端",
-      "name": "低端在线",
+      "name": "🧬低端在线",
       "type": 3,
       "api": "https://raw.githubusercontent.com/leevi0709/one/main/lib/drpy2.min.js",
       "searchable": 1,
