@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "豆瓣",
-      "name": "🍥豆瓣推荐",
+      "name": "♻️豆瓣推荐",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
@@ -13,7 +13,7 @@
     },
     {
       "key": "网盘配置",
-      "name": "网盘配置",
+      "name": "🌐网盘配置",
       "type": 3,
       "jar": "https://raw.githubusercontent.com/leevi0709/one/main/lib/pg.jar;md5;e38eae28a7e71dab9a634f9b650c3460",
       "api": "csp_Config",
@@ -23,7 +23,7 @@
     },
     {
       "key": "yydsys",
-      "name": "多多影音网盘",
+      "name": "🌐多多影音网盘",
       "type": 3,
       "api": "csp_Wobg",
       "quickSearch": 1,
@@ -34,7 +34,7 @@
     },
     {
       "key": "Wogg",
-      "name": "玩偶哥哥网盘",
+      "name": "🌐玩偶哥哥网盘",
       "type": 3,
       "api": "csp_Wogg",
       "quickSearch": 1,
@@ -45,7 +45,7 @@
     },
     {
       "key": "yyds",
-      "name": "多多影音备用",
+      "name": "🌐多多影音备用",
       "type": 3,
       "api": "csp_Wobg",
       "quickSearch": 1,
@@ -56,7 +56,7 @@
     },
     {
       "key": "夸克至臻",
-      "name": "至臻网盘",
+      "name": "🌐至臻网盘",
       "type": 3,
       "api": "csp_Wobg",
       "quickSearch": 1,
@@ -67,7 +67,7 @@
     },
     {
       "key": "蜡笔网盘",
-      "name": "蜡笔网盘",
+      "name": "🌐蜡笔网盘",
       "type": 3,
       "api": "csp_Wobg",
       "quickSearch": 1,
@@ -78,7 +78,7 @@
     },
     {
       "key": "Ppxzy",
-      "name": "皮皮虾网盘",
+      "name": "🌐皮皮虾网盘",
       "type": 3,
       "api": "csp_Ppxzy",
       "quickSearch": 1,
@@ -89,7 +89,7 @@
     },
     {
       "key": "Libvio",
-      "name": "LIBVIO网盘",
+      "name": "🌐LIBVIO网盘",
       "type": 3,
       "api": "csp_Libvio",
       "quickSearch": 1,
@@ -111,7 +111,7 @@
     },
     {
       "key": "drpy_js_爱弹幕",
-      "name": "动漫在线",
+      "name": "🐶动漫在线",
       "type": 3,
       "playerType": 1,
       "api": "https://raw.githubusercontent.com/leevi0709/one/main/lib/drpy2.min.js",
@@ -119,7 +119,7 @@
     },
     {
       "key": "星芽短剧",
-      "name": "星芽短剧",
+      "name": "🚸星芽短剧",
       "type": 3,
       "jar": "https://raw.githubusercontent.com/leevi0709/one/main/lib/spider.jar;md5;20d2ee18388ea23295700d9cfb6648c8",
       "api": "csp_AppXY",
@@ -128,31 +128,8 @@
       "filterable": 0
     },
     {
-      "key": "爱你短剧",
-      "name": "爱你短剧",
-      "type": 3,
-      "jar": "https://raw.githubusercontent.com/leevi0709/one/main/lib/spider.jar;md5;20d2ee18388ea23295700d9cfb6648c8",
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/leevi0709/one/main/lib/爱你短剧.json"
-    },
-    {
-      "key": "哔嘀影视",
-      "name": "哔嘀磁力",
-      "type": 3,
-      "jar": "https://raw.githubusercontent.com/leevi0709/one/main/lib/spider.jar;md5;20d2ee18388ea23295700d9cfb6648c8",
-      "api": "csp_XYQHiker",
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/leevi0709/one/main/lib/哔嘀影视.json"
-    },
-    {
       "key": "贱贱",
-      "name": "荐片磁力",
+      "name": "🧲荐片磁力",
       "type": 3,
       "searchable": 1,
       "quickSearch": 1,
@@ -163,7 +140,7 @@
     },
     {
       "key": "布谷tv",
-      "name": "布谷磁力",
+      "name": "🧲布谷磁力",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
@@ -184,7 +161,7 @@
     },
     {
       "key": "haokongbu",
-      "name": "好恐怖磁力",
+      "name": "🧲好恐怖磁力",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
@@ -204,7 +181,7 @@
     },
     {
       "key": "新6V",
-      "name": "新6V磁力",
+      "name": "🧲新6V磁力",
       "type": 3,
       "api": "csp_Xb6v",
       "searchable": 1,
@@ -214,14 +191,14 @@
     },
     {
       "key": "磁力熊",
-      "name": "磁力熊磁力",
+      "name": "🧲磁力熊磁力",
       "type": 3,
       "api": "https://raw.githubusercontent.com/leevi0709/one/main/lib/drpy2.min.js",
       "ext": "https://raw.githubusercontent.com/leevi0709/one/main/lib/磁力熊.js"
     },
     {
       "key": "Xunlei8",
-      "name": "迅雷吧磁力",
+      "name": "🧲迅雷吧磁力",
       "type": 3,
       "api": "csp_Xunlei8",
       "changeable": 1,
@@ -229,7 +206,7 @@
     },
     {
       "key": "SeedHub",
-      "name": "SeedHub磁力",
+      "name": "🧲SeedHub磁力",
       "type": 3,
       "api": "csp_SeedHub",
       "changeable": 1,
@@ -237,7 +214,7 @@
     },
     {
       "key": "drpy_js_酷吧",
-      "name": "酷吧磁力",
+      "name": "🧲酷吧磁力",
       "type": 3,
       "api": "https://raw.githubusercontent.com/leevi0709/one/main/lib/drpy2.min.js",
       "ext": "https://raw.githubusercontent.com/leevi0709/one/main/lib/kuba.js",
@@ -247,7 +224,7 @@
     },
     {
       "key": "YingSo",
-      "name": "影搜网盘搜索",
+      "name": "❇️影搜网盘搜索",
       "type": 3,
       "api": "csp_YingSo",
       "timeout": 60,
@@ -255,7 +232,7 @@
     },
     {
       "key": "小纸条",
-      "name": "小纸条网盘搜索",
+      "name": "❇️小纸条网盘搜索",
       "type": 3,
       "api": "csp_XiaoZhiTiao",
       "searchable": 1,
@@ -265,7 +242,7 @@
     },
     {
       "key": "TGYunPan",
-      "name": "TG搜索网盘搜索",
+      "name": "❇️TG搜索网盘搜索",
       "type": 3,
       "api": "csp_TGYunPan",
       "timeout": 60,
@@ -273,7 +250,7 @@
     },
     {
       "key": "PanSearch",
-      "name": "PanSearch网盘搜索",
+      "name": "❇️PanSearch网盘搜索",
       "type": 3,
       "api": "csp_PanSearch",
       "quickSearch": 1,
@@ -284,7 +261,7 @@
     },
     {
       "key": "易搜",
-      "name": "易搜网盘搜索",
+      "name": "❇️易搜网盘搜索",
       "type": 3,
       "api": "csp_YiSo",
       "quickSearch": 1,
@@ -295,7 +272,7 @@
     },
     {
       "key": "Qianfan",
-      "name": "千帆网盘搜索",
+      "name": "❇️千帆网盘搜索",
       "type": 3,
       "api": "csp_Qianfan",
       "quickSearch": 1,
@@ -306,7 +283,7 @@
     },
     {
       "key": "秒搜",
-      "name": "秒搜网盘搜索",
+      "name": "❇️秒搜网盘搜索",
       "type": 3,
       "api": "csp_MiaoSou",
       "timeout": 60,
@@ -318,7 +295,7 @@
     },
     {
       "key": "Funletu",
-      "name": "趣盘搜网盘搜索",
+      "name": "❇️趣盘搜网盘搜索",
       "type": 3,
       "api": "csp_Funletu",
       "quickSearch": 1,
@@ -333,7 +310,7 @@
     },
     {
       "key": "DaPanSo",
-      "name": "大盘搜网盘搜索",
+      "name": "❇️大盘搜网盘搜索",
       "type": 3,
       "api": "csp_DaPanSo",
       "quickSearch": 1,
@@ -344,7 +321,7 @@
     },
     {
       "key": "PikaSo",
-      "name": "皮卡搜网盘搜索",
+      "name": "❇️皮卡搜网盘搜索",
       "type": 3,
       "api": "csp_PikaSo",
       "quickSearch": 1,
@@ -359,7 +336,7 @@
     },
     {
       "key": "混合盘",
-      "name": "混合盘网盘搜索",
+      "name": "❇️混合盘网盘搜索",
       "type": 3,
       "api": "csp_HunHePan",
       "timeout": 60,
@@ -371,7 +348,7 @@
     },
     {
       "key": "AliShare",
-      "name": "阿里云盘分享",
+      "name": "❇️阿里云盘分享",
       "type": 3,
       "api": "csp_AliShare",
       "searchable": 1,
@@ -387,7 +364,7 @@
     },
     {
       "key": "UCShare",
-      "name": "UC云盘分享",
+      "name": "❇️UC云盘分享",
       "type": 3,
       "api": "csp_UCShare",
       "searchable": 1,
@@ -403,7 +380,7 @@
     },
     {
       "key": "QuarkShare",
-      "name": "夸克云盘分享",
+      "name": "❇️夸克云盘分享",
       "type": 3,
       "api": "csp_QuarkShare",
       "searchable": 1,
@@ -419,7 +396,7 @@
     },
     {
       "key": "115Share",
-      "name": "115云盘分享",
+      "name": "❇️115云盘分享",
       "type": 3,
       "api": "csp_P115Share",
       "searchable": 1,
@@ -435,7 +412,7 @@
     },
     {
       "key": "bili",
-      "name": "哔哩哔哩",
+      "name": "🧼哔哩哔哩",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -447,16 +424,8 @@
       }
     },
     {
-      "key": "JustLive",
-      "name": "JustLive直播",
-      "type": 3,
-      "api": "csp_JustLive",
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
       "key": "Yinyuetai",
-      "name": "音悦台",
+      "name": "🎸音悦台",
       "type": 3,
       "api": "csp_Yinyuetai",
       "searchable": 1,
@@ -464,7 +433,7 @@
     },
     {
       "key": "FirstAid",
-      "name": "急救知识 ",
+      "name": "💊急救知识 ",
       "type": 3,
       "api": "csp_FirstAid",
       "searchable": 0,
