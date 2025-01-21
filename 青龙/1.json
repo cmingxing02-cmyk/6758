@@ -75,6 +75,19 @@
 ]
 }
 },
+{"key":"yydsys",
+"name":"🏵多多影视",
+"jar":"./custom_spider.jar",
+"type":3,
+"api":"csp_kongbai",
+"searchable":1,
+"changeable":0,
+"ext":{
+"commonConfig":"./peizhi.json",
+"siteUrl":"https://tv.yydsys.top/",
+"filter":"./wogg.json"
+}
+},
 {
 "key": "木星",
 "name": "🌞木星影视",
