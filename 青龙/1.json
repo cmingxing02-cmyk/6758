@@ -651,19 +651,18 @@
   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
   "logo": "https://epg.iill.top/logo/{name}.png"
 },
-{
-  "name": "玩偶‍IPV4",
-  "type": 0,
-  "url": "https://ghgo.xyz/raw.githubusercontent.com/MemoryCollection/IPTV/refs/heads/main/multicast.txt",
-  "playerType": 1,
-  "logo": "https://ghgo.xyz/raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/{name}.png"
-},
-{
-  "name": "玩偶‍IPV6①",
-  "type": 0,
-  "url": "https://ghgo.xyz/raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Gather.m3u",
-  "playerType": 1
-},
+    {
+      "name": "咕咕咕",
+      "type": 0,
+      "url": "https://www.freetv.top/migu.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "范明明",
+      "type": 0,
+      "url": "https://ghfast.top/raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u",
+      "playerType": 1
+    },
 {
   "name": "玩偶‍平台直播",
   "type": 0,
