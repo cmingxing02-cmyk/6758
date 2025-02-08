@@ -39,18 +39,8 @@
 "changeable":1
 },
     {
-      "key": "樱花影视",
-      "name": "🌸樱花如雪┃4K纯净",
-      "type": 3,
-      "api": "csp_Lggys",
-      "jar": "http://我不是.摸鱼儿.com/by/jar/PizazzGY.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "人人",
-      "name": "☃️我为人人┃4K纯净",
+      "name": "☃️人人4K",
       "type": 3,
       "api": "csp_Xdai",
       "jar": "http://我不是.摸鱼儿.com/by/jar/PizazzGY.php",
