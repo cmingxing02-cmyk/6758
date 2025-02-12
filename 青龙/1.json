@@ -283,17 +283,6 @@
 "style":{"type":"rect",
 "ratio":3.8}},
 {
-"key":"926看球",
-"name":"⚽926看球",
-"type":3,
-"api":"csp_kanqiu926",
-"searchable":0,
-"changeable":0,
-"style":{
-"type":"list"
-}
-},
-{
   "key": "alllive",
   "name": "📽️一直直播",
   "type": 3,
