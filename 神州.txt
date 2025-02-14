@@ -1,0 +1,23 @@
+﻿[
+  {
+    "name": "推荐",
+    "list": [
+      {
+        "url": "",
+        "icon": "https://jihulab.com/fourd/FourD/-/raw/main/莫比乌斯环.jpg"
+      }
+    ]
+  },
+  {
+    "name": "检查更新",
+    "list": [
+
+      {
+         "name": "神州本地",
+         "url": "https://gitee.com/yiwu369/6758/raw/master/神州0213.zip",
+         "icon": "",
+         "version": "2.13"
+      }
+    ]
+  },
+  ]
