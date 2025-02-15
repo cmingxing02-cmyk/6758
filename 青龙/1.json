@@ -47,21 +47,57 @@
 "searchable": 1,
 "changeable": 1
 },
-{"key":"csp_Duopan",
-"name":"🖍︎蜡笔影视",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/PandaQ241016.jar",
-"type":3,
-"api":"csp_Duopan",
-"filterable": 1,
-"ext":{
-"site_urls":[
-"https://duopan.fun",
-"http://labipan.com",
-"https://mihdr.top",
-"http://feimaoai.site"
-]
-}
-},
+    {
+      "key": "115",
+      "name": "💓‍1154K‍",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+      "type": 3,
+      "api": "csp_Wex115shareGuard",
+      "searchable": 1,
+      "changeable": 1,
+      "timeout": 50,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "Wexnullname",
+      "name": "💓无名影视",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+      "type": 3,
+      "api": "csp_WexnullnameGuard",
+      "searchable": 1,
+      "changeable": 1,
+      "timeout": 120
+    },
+        {
+      "key": "Wex4kfmGuard",
+      "name": "💓影库115",
+      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+      "type": 3,
+      "api": "csp_Wex4kfmGuard",
+      "searchable": 1,
+      "changeable": 1,
+      "timeout": 120
+    },
+        {
+      "key": "WexshuangzixingGuard",
+      "name": "💓双星夸克",
+      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+      "type": 3,
+      "api": "csp_WexshuangzixingGuard",
+      "searchable": 1,
+      "changeable": 1
+    },
+        {
+      "key": "WexxzysGuard",
+      "name": "💓校长夸克",
+      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+      "type": 3,
+      "api": "csp_WexxzysGuard",
+      "searchable": 1,
+      "changeable": 1
+    },
 {"key":"yydsys",
 "name":"🏵多多影视",
 "jar":"./custom_spider.jar",
