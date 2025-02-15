@@ -39,14 +39,14 @@
 "searchable":1,
 "changeable":1
 },
-{"key":"Wexzhizhen",
+{"key": "Wexzhizhen",
 "name":"💥至臻夸克",
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-"type":3,
-"api":"csp_Wexzhizhen",
-"searchable":1,
-"changeable":1
-},                                                      
+"type": 3,
+"api": "csp_WexzhizhenGuard",
+"searchable": 1,
+"changeable": 1
+},
 {"key":"csp_Duopan",
 "name":"🖍︎蜡笔影视",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/PandaQ241016.jar",
