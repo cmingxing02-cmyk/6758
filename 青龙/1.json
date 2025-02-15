@@ -138,7 +138,7 @@
 {
 "key": "哔哩FM",
 "name": "💮哔哩哔哩",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/zx/custom_spider.jar",
+"jar":"./custom_spider.jar",
 "type": 3,
 "api": "csp_Bili",
 "searchable": 1,
