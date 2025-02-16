@@ -47,77 +47,75 @@
 "searchable": 1,
 "changeable": 1
 },
-    {
-      "key": "115",
-      "name": "💓‍1154K‍",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-      "type": 3,
-      "api": "csp_Wex115shareGuard",
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 50,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "Wexnullname",
-      "name": "💓无名影视",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-      "type": 3,
-      "api": "csp_WexnullnameGuard",
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 120
-    },
-        {
-      "key": "Wex4kfmGuard",
-      "name": "💓影库115",
-      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-      "type": 3,
-      "api": "csp_Wex4kfmGuard",
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 120
-    },
-        {
-      "key": "WexshuangzixingGuard",
-      "name": "💓双星夸克",
-      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-      "type": 3,
-      "api": "csp_WexshuangzixingGuard",
-      "searchable": 1,
-      "changeable": 1
-    },
-        {
-      "key": "WexxzysGuard",
-      "name": "💓校长夸克",
-      "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
-      "type": 3,
-      "api": "csp_WexxzysGuard",
-      "searchable": 1,
-      "changeable": 1
-    },
-{"key": "贱贱",
- "name": "🧲荐片影视",
- "type": 3,
- "api": "csp_JPJ",
- "playerType": 2,
- "searchable": 1,
- "quickSearch": 1,
- "changeable": 0
- },
 {
-"key": "新6V",
-"name": "🧲新6V影视",
-"type": 3,
-"api": "csp_SixV",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"ext": "https://www.xb6v.com/"
- },
- {
+"key":"115",
+"name":"💓‍1154K‍",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+"type":3,
+"api":"csp_Wex115shareGuard",
+"searchable":1,
+"changeable":1,
+"timeout":50,
+"style":{
+"type":"list"
+}
+},
+{
+"key":"Wexnullname",
+"name":"💓无名影视",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+"type":3,
+"api":"csp_WexnullnameGuard",
+"searchable":1,
+"changeable":1,
+"timeout":120
+},
+{
+"key":"Wex4kfmGuard",
+"name":"💓影库115",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+"type":3,
+"api":"csp_Wex4kfmGuard",
+"searchable":1,
+"changeable":1,
+"timeout":120
+},
+{
+"key":"WexshuangzixingGuard",
+"name":"💓双星夸克",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+"type":3,
+"api":"csp_WexshuangzixingGuard",
+"searchable":1,
+"changeable":1
+},
+{
+"key":"WexxzysGuard",
+"name":"💓校长夸克",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739022222434/wex.txt",
+"type":3,
+"api":"csp_WexxzysGuard",
+"searchable":1,
+"changeable":1
+},
+{"key":"贱贱",
+"name":"🧲荐片影视",
+"type":3,
+"api":"csp_JPJ",
+"playerType":2,
+"searchable":1,
+"quickSearch":1,
+"changeable":0},
+{"key":"新6V",
+"name":"🧲新6V影视",
+"type":3,
+"api":"csp_SixV",
+"searchable":1,
+"quickSearch":1,
+"changeable":0,
+"ext":"https://www.xb6v.com/"
+},
+{
 "key":"腾讯弹幕",
 "name":"👑腾讯",
 "jar":"./spider.jar",
