@@ -28,38 +28,6 @@
 "changeable": 0,
 "ext": "https://www.xb6v.com/"
  },
- {
-"key":"腾讯弹幕",
-"name":"👑腾讯",
-"jar":"./青龙/spider.jar",
-"type":3,
-"api":"./青龙/JS/drpy2.min.js",
-"ext":"./青龙/JS/腾讯弹幕.js"
-},
-{
-"key":"优酷弹幕",
-"name":"👑优酷",
-"jar":"./青龙/spider.jar",
-"type":3,
-"api":"./青龙/JS/drpy2.min.js",
-"ext":"./青龙/JS/优酷弹幕.js"
-},
-{
-"key":"芒果弹幕",
-"name":"👑芒果",
-"jar":"./青龙/spider.jar",
-"type":3,
-"api":"./青龙/JS/drpy2.min.js",
-"ext":"./青龙/JS/芒果弹幕.js"
-},
-{
-"key":"爱奇艺弹幕",
-"name":"👑爱奇艺",
-"jar":"./青龙/spider.jar",
-"type":3,
-"api":"./青龙/JS/drpy2.min.js",
-"ext":"./青龙/JS/爱奇艺弹幕.js"
-},
 {"key": "文采",
 "name": "💮文采秒播",
 "type": 3,
