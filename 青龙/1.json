@@ -98,7 +98,7 @@
 },
 {"key":"csp_Nongm",
 "name":"🌾农民秒播",
-"jar":"clan://localhost/6758/朱雀/spider.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/朱雀/spider.jar",
 "type":3,
 "api":"csp_Nongm"},
 {"key":"贱贱",
