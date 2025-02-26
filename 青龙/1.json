@@ -3,13 +3,15 @@
 "wallpaper":"https://深色壁纸.xxooo.cf/",
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
-{"key":"豆豆",
+{"key":"豆",
 "name":"🐲青龙推荐",
 "type":3,
-"api":"csp_DouDou",
+"api":"csp_DouDouGuard",
+"indexs":1,
 "searchable":0,
 "quickSearch":0,
-"filterable":0},
+"filterable":0
+},
 {"key":"Wexconfig",
 "name":"🐲配置token",
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
@@ -18,10 +20,11 @@
 "searchable":0,
 "changeable":0,
 "indexs":0},
-{"key":"玩偶",
-"name":"🧸玩偶‍哥哥",
+{
+"key":"玩偶",
+"name":"🧸玩偶哥哥",
 "type":3,
-"api":"csp_WoGG",
+"api":"csp_WoGGGuard",
 "searchable":1,
 "quickSearch":1,
 "changeable":0,
@@ -29,7 +32,11 @@
 "Cloud-drive":"tvfan/Cloud-drive.txt",
 "from":"4k|auto",
 "siteUrl":"https://www.wogg.net/",
-"danMu":"弹"}},
+"danMu":"弹"
+}
+},
+                                                    }
+}
 {"key":"WexfeimaoziyuanGuard",
 "name":"🧸木偶UC",
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
