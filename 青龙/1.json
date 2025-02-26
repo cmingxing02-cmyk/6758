@@ -1,10 +1,10 @@
 {
-"spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740523835818/f0226.txt",
-"wallpaper":"https://深色壁纸.xxooo.cf/",
+"spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740523835818/f0226.txt;md5;c4701a89448cfd4b3840d57729772b3b",
+"wallpaper":"clan://localhost/6758/本地壁纸.jpg",
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
 {"key":"豆",
-"name":"🐲青龙推荐",
+"name":"🐲青龙推荐20250226",
 "type":3,
 "api":"csp_DouDouGuard",
 "indexs":1,
@@ -14,7 +14,7 @@
 },
 {"key":"Wexconfig",
 "name":"🐲配置token",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
 "type":3,
 "api":"csp_WexokconfigGuard",
 "searchable":0,
@@ -35,11 +35,9 @@
 "danMu":"弹"
 }
 },
-                                                    }
-}
 {"key":"WexfeimaoziyuanGuard",
 "name":"🧸木偶UC",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
 "type":3,
 "api":"csp_WexfeimaoziyuanGuard",
 "searchable":1,
