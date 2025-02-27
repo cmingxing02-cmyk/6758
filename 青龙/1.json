@@ -410,18 +410,6 @@
   "from": "4k|auto"
 }
 },
-{"key":"xzso",
-"name":"🌐盘它三盘",
-"type": 3,
-"api": "csp_XzsoGuard",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 0,
-"ext": {
-  "Cloud-drive": "tvfan/Cloud-drive.txt",
-  "from": "4k|auto"
-}
-},
 {"key":"米搜",
 "name":"🌐米搜夸父",
 "type": 3,
