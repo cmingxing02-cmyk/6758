@@ -1,10 +1,10 @@
 {
-"spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740523835818/f0226.txt;md5;c4701a89448cfd4b3840d57729772b3b",
+"spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740660095211/f0227a.tx",
 "wallpaper":"clan://localhost/6758/本地壁纸.jpg",
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
 {"key":"豆",
-"name":"🐲青龙推荐20250226",
+"name":"🐲青龙推荐20250227",
 "type":3,
 "api":"csp_DouDouGuard",
 "indexs":1,
@@ -51,17 +51,55 @@
 "changeable":1
 },
 {
-"key":"115",
-"name":"💓‍1154K‍",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
+"key":"WexshuangzixingGuard",
+"name":"🐲双星夸克",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
 "type":3,
-"api":"csp_Wex115shareGuard",
+"api":"csp_WexshuangzixingGuard",
+"searchable":1,
+"changeable":1
+},
+{
+"key":"WexxzysGuard",
+"name":"🐲校长夸克",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"type":3,
+"api":"csp_WexxzysGuard",
+"searchable":1,
+"changeable":1
+},
+{
+"key":"Wex4kfmGuard",
+"name":"💓影库115",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"type":3,
+"api":"csp_Wex4kfmGuard",
 "searchable":1,
 "changeable":1,
-"timeout":50,
+"timeout":120
+},
+{
+"key":"影视配置",
+"name":"🐶天翼配置",
+"type":3,
+"api":"csp_Wexconfig",
+"searchable":0,
+"changeable":0,
+"indexs":0,
 "style":{
-"type":"list"
-}
+"type":"rect",
+"ratio":1.597
+},
+"jar":"./wex.jar"
+},
+{
+"key":"雷鲸",
+"name":"🐶雷鲸天翼",
+"type":3,
+"api":"csp_Wexleijing",
+"searchable":1,
+"changeable":1,
+"jar":"./wex.jar"
 },
 {
 "key":"Wexnullname",
@@ -73,34 +111,7 @@
 "changeable":1,
 "timeout":120
 },
-{
-"key":"Wex4kfmGuard",
-"name":"💓影库115",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
-"type":3,
-"api":"csp_Wex4kfmGuard",
-"searchable":1,
-"changeable":1,
-"timeout":120
-},
-{
-"key":"WexshuangzixingGuard",
-"name":"💓双星夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
-"type":3,
-"api":"csp_WexshuangzixingGuard",
-"searchable":1,
-"changeable":1
-},
-{
-"key":"WexxzysGuard",
-"name":"💓校长夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740283001294/wex.txt",
-"type":3,
-"api":"csp_WexxzysGuard",
-"searchable":1,
-"changeable":1
-},
+
 {"key":"贱贱",
 "name":"🧲荐片影视",
 "type":3,
@@ -158,11 +169,6 @@
 "searchable":1,
 "quickSearch":1,
 "changeable":1},
-{"key":"csp_Nongm",
-"name":"🌾农民秒播",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/朱雀/spider.jar",
-"type":3,
-"api":"csp_Nongm"},
 {"key":"星芽短剧",
 "name":"🚸星芽短剧",
 "type":3,
@@ -358,105 +364,114 @@
 "changeable":0},
 {"key":"抠搜",
 "name":"🌐抠抠搜搜",
-"type":3,
-"api":"csp_KkSs",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_KkSsGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"UC",
 "name":"🌐优汐搜搜",
-"type":3,
-"api":"csp_UuSs",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_UuSsGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto",
+  "pturl": "http://mo.muouso.fun/|http://149.88.87.72:5666/|http://54271.fun/"
+}
+},
 {"key":"PanSso",
 "name":"🌐盘他三盘",
-"type":3,
-"api":"csp_PanSso",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_PanSsoGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"YpanSo",
 "name":"🌐盘她三盘",
-"type":3,
-"api":"csp_YpanSo",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_YpanSoGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"xzso",
 "name":"🌐盘它三盘",
-"type":3,
-"api":"csp_xzso",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_XzsoGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"米搜",
 "name":"🌐米搜夸父",
-"type":3,
-"api":"csp_MIPanSo",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_MIPanSoGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"夸搜",
-"name":"🌐夸搜夸父",
-"type":3,
-"api":"csp_PanSearch",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"pan":"quark",
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"name":"🌐夸搜夸克",
+"type": 3,
+"api": "csp_PanSearchGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "pan": "quark",
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"Aliso",
 "name":"🌐盘搜阿狸",
-"type":3,
-"api":"csp_PanSearch",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
+"type": 3,
+"api": "csp_PanSearchGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+},
 {"key":"YiSo",
 "name":"🌐易搜阿狸",
-"type":3,
-"api":"csp_YiSo",
-"searchable":1,
-"quickSearch":1,
-"changeable":0,
-"ext":{
-"Cloud-drive":"tvfan/Cloud-drive.txt",
-"from":"4k|auto"}},
-{"key":"影搜",
-"name":"🌐影搜搜索",
-"type":3,
-"api":"csp_Yingso",
-"searchable":1,
-"filterable":0,
-"changeable":0,
-"ext":{"token":"file://TV/ali_token.txt",
-"cookie":"file://TV/quark_cookie.txt"},
-"timeout":15}],
+"type": 3,
+"api": "csp_YiSoGuard",
+"searchable": 1,
+"quickSearch": 1,
+"changeable": 0,
+"ext": {
+  "Cloud-drive": "tvfan/Cloud-drive.txt",
+  "from": "4k|auto"
+}
+}],
 "parses":[{"name":"YuMi-vip",
 "type":0,
 "url":"https://jx.xmflv.com/?url=",
