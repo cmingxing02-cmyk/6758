@@ -4,7 +4,7 @@
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
 {"key":"豆",
-"name":"🐲青龙推荐 0303",
+"name":"🐲青龙推荐 0306",
 "type":3,
 "api":"csp_DouDouGuard",
 "indexs":1,
@@ -14,7 +14,7 @@
 },
 {"key":"Wexconfig",
 "name":"🐲配置token",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"jar":"./wex.txt",
 "type":3,
 "api":"csp_WexokconfigGuard",
 "searchable":0,
@@ -37,7 +37,7 @@
 },
 {"key":"WexfeimaoziyuanGuard",
 "name":"🧸木偶UC",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"jar":"./wex.txt",
 "type":3,
 "api":"csp_WexfeimaoziyuanGuard",
 "searchable":1,
@@ -53,7 +53,7 @@
 {
 "key":"WexshuangzixingGuard",
 "name":"🐲双星夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"jar":"./wex.txt",
 "type":3,
 "api":"csp_WexshuangzixingGuard",
 "searchable":1,
@@ -62,7 +62,7 @@
 {
 "key":"WexxzysGuard",
 "name":"🐲校长夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"jar":"./wex.txt",
 "type":3,
 "api":"csp_WexxzysGuard",
 "searchable":1,
@@ -71,7 +71,7 @@
 {
 "key":"Wex4kfmGuard",
 "name":"💓影库115",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740321127024/wex.txt",
+"jar":"./wex.txt",
 "type":3,
 "api":"csp_Wex4kfmGuard",
 "searchable":1,
