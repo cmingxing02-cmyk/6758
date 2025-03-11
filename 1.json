@@ -102,7 +102,6 @@
 "中国动漫"]},
 {"key":"比特",
 "name":"🍄比特秒播",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fm.jar",
 "type":3,
 "api":"csp_BttwooGuard",
 "searchable":1,
