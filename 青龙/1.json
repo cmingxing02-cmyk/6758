@@ -68,16 +68,6 @@
 "searchable":1,
 "changeable":1
 },
-{
-"key":"Wex4kfmGuard",
-"name":"💓影库115",
-"jar":"./wex.txt",
-"type":3,
-"api":"csp_Wex4kfmGuard",
-"searchable":1,
-"changeable":1,
-"timeout":120
-},
 {"key":"贱贱",
 "name":"🧲荐片影视",
 "type": 3,
@@ -162,7 +152,7 @@
 "filterable":0},
 {
 "key": "Bili",
-"name": "🅱哔哔合集┃弹幕",
+"name": "🅱哔哔合集",
 "type": 3,
 "api": "csp_BiliGuard",
 "style": {
@@ -178,7 +168,7 @@
 },
 {
 "key": "Biliych",
-"name": "🅱哔哔演唱会┃弹幕",
+"name": "🅱哔哔演唱会",
 "type": 3,
 "api": "csp_BiliGuard",
 "style": {
@@ -342,28 +332,8 @@
 "ext": "FbjDcUxPqpfNr0QF4QvE6sExbdBHCJkQSzBQt+vmhxkUAtbepC6RjQjA6r70U2OrZ3mJyX4hh2AsXS8mTp9pKB8="
 },
 {
-"key": "神车",
-"name": "🚎神车秒播",
-"type": 3,
-"api": "csp_AppSxGuard",
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 1,
-"ext": "FbjPcVZY48PN/RIZ5QqOrsp1OZsTS9wQSSpQpK6jnh0fUMKIu22IxR6Z7/exDifuKH+Agjg9"
-},
-{
-"key": "白白",
-"name": "🐟白白秒播",
-"type": 3,
-"api": "csp_SbaibaiGuard",
-"playerType": 2,
-"searchable": 1,
-"quickSearch": 1,
-"changeable": 1
-},
-{
 "key": "酷奇",
-"name": "🎤酷奇┃MV",
+"name": "🎤酷奇MV",
 "type": 3,
 "api": "https://raw.gitmirror.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
 "ext": "https://raw.gitmirror.com/fantaiying7/EXT/refs/heads/main/酷奇MV.js",
