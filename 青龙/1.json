@@ -35,14 +35,6 @@
 "danMu":"弹"
 }
 },
-{"key":"WexfeimaoziyuanGuard",
-"name":"🐲木偶UC",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
-"type":3,
-"api":"csp_WexfeimaoziyuanGuard",
-"searchable":1,
-"searchTop":true,
-"changeable":1},
 {"key":"本地更新",
 "name":"📂本地更新",
 "type":3,
