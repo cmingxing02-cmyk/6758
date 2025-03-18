@@ -520,6 +520,16 @@
 "from":"4k|auto"
 }
 },
+{
+"key":"WexTJso",
+"name":"🌐TJ综合",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"type":3,
+"api":"csp_WexTJsoGuard",
+"searchable":1,
+"quickSearch":1,
+"changeable":0
+},
 {"key":"UC",
 "name":"🌐优汐搜搜",
 "type":3,
