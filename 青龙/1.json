@@ -14,7 +14,7 @@
 },
 {"key":"Wexconfig",
 "name":"🐲配置token",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexokconfigGuard",
 "searchable":0,
@@ -46,7 +46,7 @@
 "ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"},
 {"key":"Wexzhizhen",
 "name":"🐲至臻夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexzhizhenGuard",
 "searchable":1,
@@ -55,7 +55,7 @@
 {
 "key":"Wexerxiaoziyuan",
 "name":"🐲二小夸克‍",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexerxiaoziyuanGuard",
 "searchable":1,
@@ -64,7 +64,7 @@
 {
 "key":"WexxiaomiziyuanGuard",
 "name":"🐲小米UC",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexxiaomiziyuanGuard",
 "searchable":1,
@@ -73,7 +73,7 @@
 {
 "key":"Wexmuougg",
 "name":"🐲木偶4K",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexmuouggGuard",
 "searchable":1,
@@ -82,7 +82,7 @@
 {
 "key":"Wexnullname",
 "name":"🐲无名4K",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexnullnameGuard",
 "searchable":1,
@@ -92,7 +92,7 @@
 {
 "key":"Wexyingchao",
 "name":"🐲鸟巢4K",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexyingchaoGuard",
 "searchable":1,
@@ -101,7 +101,7 @@
 {
 "key":"Wexwanni",
 "name":"🐲玩你4K",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexwanniGuard",
 "searchable":1,
@@ -110,7 +110,7 @@
 {
 "key":"雷鲸",
 "name":"🐲雷鲸4K‍",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexleijingGuard",
 "searchable":1,
@@ -119,7 +119,7 @@
 {
 "key":"海绵",
 "name":"🐲‍海绵4K‍",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexTYhaimianGuard",
 "searchable":1,
@@ -129,7 +129,7 @@
 {
 "key":"WextexiafanGuard",
 "name":"🐲下饭4K",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WextexiafanGuard",
 "searchable":1,
@@ -138,7 +138,7 @@
 {
 "key":"WexshuangzixingGuard",
 "name":"🐲双星夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexshuangzixingGuard",
 "searchable":1,
@@ -147,7 +147,7 @@
 {
 "key":"WexxzysGuard",
 "name":"🐲校长夸克",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexxzysGuard",
 "searchable":1,
@@ -156,7 +156,7 @@
 {
 "key":"賤賤",
 "name":"🧲荐片影视",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexJianpianGuard",
 "searchable":1,
@@ -300,7 +300,7 @@
 {
 "key":"Wexzxzj",
 "name":"🎇外剧秒播",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexzxzjGuard",
 "searchable":1,
@@ -309,7 +309,7 @@
 {
 "key":"Wexbaipiao",
 "name":"🎇星星秒播",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexbaipiaoGuard",
 "searchable":1,
@@ -318,7 +318,7 @@
 {
 "key":"Wexsaohuo",
 "name":"🎇火火秒播",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexsaohuoGuard",
 "searchable":1,
@@ -603,7 +603,7 @@
 {
 "key":"WexTJso",
 "name":"🌐TJ综合",
-"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742218962852/wex.txt;md5;570931c857d40c1749dd0ebe17da",
+"jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
 "type":3,
 "api":"csp_WexTJsoGuard",
 "searchable":1,
@@ -611,7 +611,7 @@
 "changeable":0
 },
 {"key":"UC",
-"name":"🌐优汐搜搜",
+"name":"🌐优汐盘搜",
 "type":3,
 "api":"csp_UuSsGuard",
 "searchable":1,
@@ -648,7 +648,7 @@
 }
 },
 {"key":"米搜",
-"name":"🌐米搜夸父",
+"name":"🌐夸克米搜",
 "type":3,
 "api":"csp_MIPanSoGuard",
 "searchable":1,
