@@ -35,15 +35,6 @@
 "danMu":"弹"
 }
 },
-{"key":"本地更新",
-"name":"📂本地更新",
-"type":3,
-"jar":"https://pan.beecld.com/f/zGeCN/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
-"api":"csp_Market",
-"searchable":0,
-"changeable":0,
-"indexs":0,
-"ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"},
 {"key":"Wexzhizhen",
 "name":"🐲至臻夸克",
 "jar":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742475704348/wex.txt;md5;a23612ed92591d24916fa0cab33fb3ac",
