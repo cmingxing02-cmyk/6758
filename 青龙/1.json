@@ -383,6 +383,38 @@
 "filterable": 1,
 "timeout": 60,
 "ext": ""},
+{
+"key":"csp_XYQHiker_戏曲多多",
+"name":"🅰️广东潮剧",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/custom_spider.jar",
+"type":3,
+"api":"csp_XYQHiker",
+"searchable":1,
+"quickSearch":1,
+"filterable":1,
+"categories":[
+"潮剧"
+],
+"ext":"https://gitee.com/yiwu369/6758/raw/master/jar/戏曲多多.json"
+},
+{
+"key":"戏曲",
+"name":"🅱️广东潮剧",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Yoursmile.jar",
+"type":3,
+"api":"csp_Bili",
+"searchable":0,
+"quickSearch":0,
+"filterable":1,
+"style":{
+"type":"rect",
+"ratio":1.433
+},
+"ext":{
+"json":"https://gitee.com/yiwu369/6758/raw/master/jar/Blixq.json",
+"cookie":""
+}
+},
 {"key":"csp_Nongm",
 "name":"🌾农民秒播",
 "jar":"clan://localhost/6758/朱雀/spider.jar",
