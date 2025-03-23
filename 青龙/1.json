@@ -14,17 +14,6 @@
 "filterable":0
 },
 {
-"key":"本地更新",
-"name":"📂本地更新",
-"type":3,
-"jar":"https://gitee.com/liu_wuyou/box/raw/master/jar/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
-"api":"csp_Market",
-"searchable":0,
-"changeable":0,
-"indexs":0,
-"ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"
-},
-{
 "key":"玩偶",
 "name":"🧸玩偶哥哥",
 "jar":"./fan.jar",
