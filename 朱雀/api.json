@@ -118,20 +118,23 @@
             "click": "document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();",
             "api": "csp_SaoHuo"
         },
-        {
-            "key": "Bili",
-            "name": "🎒哔哔┃合集",
-            "type": 3,
-            "api": "csp_Bili",
-            "style": {
-                "type": "rect",
-                "ratio": 1.597
-            },
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0,
-            "ext":"https://gitee.com/yiwu369/6758/raw/master/朱雀/json/bilibili.json"
-        },
+{
+"key":"Bili",
+"name":"🅱️哔哔合集",
+"jar":"./fan.jar",
+"type":3,
+"api":"csp_BiliGuard",
+"style":{
+"type":"rect",
+"ratio":1.597
+},
+"searchable":1,
+"quickSearch":0,
+"changeable":0,
+"ext":{
+"json":"https://im.feelec.com.cn/res/file.html?id=2c9a91099293dce40194194e5a5f7474"
+}
+},
         {
             "key": "csp_农民",
             "name": "🐶汪汪┃独家",
