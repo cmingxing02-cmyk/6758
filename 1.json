@@ -14,7 +14,7 @@
 },
 {
 "key":"戏曲",
-"name":"🅱️广东潮剧",
+"name":"🅰️广东潮剧",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/Yoursmile.jar",
 "type":3,
 "api":"csp_Bili",
@@ -29,6 +29,20 @@
 "json":"https://gitee.com/yiwu369/6758/raw/master/jar/Blixq.json",
 "cookie":""
 }
+},
+{
+"key":"csp_XYQHiker_戏曲多多",
+"name":"🅱️广东潮剧",
+"type":3,
+"api":"csp_XYQHiker",
+"searchable":1,
+"quickSearch":1,
+"filterable":1,
+"ext":"https://6509.kstore.space/%E5%A5%BD/%E5%A5%BD/%E5%AD%A6/%E4%B9%A0/%E5%A4%A9/%E5%A4%A9/%E5%90%91/%E4%B8%8A/%E5%A5%BD%E5%A5%BD%E5%AD%A6%E4%B9%A0%E5%A4%A9%E5%A4%A9%E5%90%91%E4%B8%8A/lib/%E6%88%8F%E6%9B%B2%E5%A4%9A%E5%A4%9A",
+"categories":[
+"潮剧"
+],
+"jar":"https://6509.kstore.space/%E5%A5%BD/%E5%A5%BD/%E5%AD%A6/%E4%B9%A0/%E5%A4%A9/%E5%A4%A9/%E5%90%91/%E4%B8%8A/%E5%A5%BD%E5%A5%BD%E5%AD%A6%E4%B9%A0%E5%A4%A9%E5%A4%A9%E5%90%91%E4%B8%8A/lib/XYQD"
 },
 {
 "key":"索尼资源",
@@ -65,7 +79,6 @@
 "体育赛事",
 "篮球",
 "足球",
-"斯诺克",
 "影视解说"
 ],
 "searchable":1,
