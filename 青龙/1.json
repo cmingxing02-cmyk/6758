@@ -1,4 +1,4 @@
-﻿{
+{
 "spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1742238202186/f0318.txt;md5;dda5ab42b722f13761900308a6caff89",
 "wallpaper":"https://6758.kstore.space/%E6%9C%AC%E5%9C%B0%E5%A3%81%E7%BA%B8.jpg",
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
@@ -12,15 +12,6 @@
 "quickSearch":0,
 "filterable":0
 },
-{"key":"本地更新",
-"name":"📂本地更新",
-"type":3,
-"jar":"https://gitee.com/liu_wuyou/box/raw/master/jar/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
-"api":"csp_Market",
-"searchable":0,
-"changeable":0,
-"indexs":0,
-"ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"},
 {
 "key":"玩偶",
 "name":"🧸玩偶哥哥",
