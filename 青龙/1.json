@@ -14,17 +14,6 @@
 "filterable":0
 },
 {
-"key":"本地更新",
-"name":"📂本地更新",
-"type":3,
-"jar":"https://gitee.com/liu_wuyou/box/raw/master/jar/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
-"api":"csp_Market",
-"searchable":0,
-"changeable":0,
-"indexs":0,
-"ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"
-},
-{
 "key":"玩偶",
 "name":"🧸玩偶哥哥",
 "jar":"./fan.jar",
@@ -40,7 +29,7 @@
 "danMu":"弹"}
 },
 {"key":"Wexconfig",
-"name":"🌐配置网盘",
+"name":"🐉配置网盘",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexokconfigGuard",
@@ -49,7 +38,7 @@
 "indexs":0},
 {
 "key":"Wexpan123ziyuanGuard",
-"name":"🌐二小123",
+"name":"🐉二小123",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_Wexpan123ziyuanGuard",
@@ -57,7 +46,7 @@
 "changeable":1
 },
 {"key":"Wexzhizhen",
-"name":"🌐至臻夸克",
+"name":"🐉至臻夸克",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexzhizhenGuard",
@@ -66,7 +55,7 @@
 },
 {
 "key":"Wexerxiaoziyuan",
-"name":"🌐二小夸克‍",
+"name":"🐉二小夸克‍",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexerxiaoziyuanGuard",
@@ -75,7 +64,7 @@
 },
 {
 "key":"Wexnullname",
-"name":"🌐无名夸克",
+"name":"🐉无名夸克",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexnullnameGuard",
@@ -85,7 +74,7 @@
 },
 {
 "key":"WextexiafanGuard",
-"name":"🌐下饭夸克",
+"name":"🐉下饭夸克",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WextexiafanGuard",
@@ -94,7 +83,7 @@
 },
 {
 "key":"WexshuangzixingGuard",
-"name":"🌐双星夸克",
+"name":"🐉双星夸克",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexshuangzixingGuard",
@@ -103,7 +92,7 @@
 },
 {
 "key":"WexxzysGuard",
-"name":"🌐校长夸克",
+"name":"🐉校长夸克",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexxzysGuard",
@@ -112,7 +101,7 @@
 },
 {
 "key":"Wexwanni",
-"name":"🌐夸克UC",
+"name":"🐉夸克UC",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexwanniGuard",
@@ -121,7 +110,7 @@
 },
 {
 "key":"Wexmuougg",
-"name":"🌐木偶UC",
+"name":"🐉木偶UC",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexmuouggGuard",
@@ -130,7 +119,7 @@
 },
 {
 "key":"WexfeimaoziyuanGuard",
-"name":"🌐肥猫UC",
+"name":"🐉肥猫UC",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexfeimaoziyuanGuard",
@@ -139,7 +128,7 @@
 },
 {
 "key":"WexxiaomiziyuanGuard",
-"name":"🌐小米UC",
+"name":"🐉小米UC",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexxiaomiziyuanGuard",
@@ -148,7 +137,7 @@
 },
 {
 "key":"Wex4kfmGuard",
-"name":"🌐影库115",
+"name":"🐉影库115",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_Wex4kfmGuard",
@@ -158,7 +147,7 @@
 },
 {
 "key":"配置中心",
-"name":"💖‍配置中心",
+"name":"🅾️‍配置中心",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_ConfigGuard",
@@ -172,7 +161,7 @@
 },
 {
 "key":"玩偶弹幕版",
-"name":"💖玩偶4K",
+"name":"🅾️玩偶4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_WoggGuard",
@@ -190,7 +179,7 @@
 },
 {
 "key":"二小弹幕",
-"name":"💖二小4K",
+"name":"🅾️二小4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_ErXiaoGuard",
@@ -208,7 +197,7 @@
 },
 {
 "key":"木偶弹幕",
-"name":"💖木偶4K",
+"name":"🅾️木偶4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_MuouGuard",
@@ -226,7 +215,7 @@
 },
 {
 "key":"蜡笔弹幕",
-"name":"💖蜡笔4K",
+"name":"🅾️蜡笔4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_LabiGuard",
@@ -243,7 +232,7 @@
 },
 {
 "key":"闪电弹幕",
-"name":"💖闪电4K",
+"name":"🅾️闪电4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_ShanDianGuard",
@@ -261,7 +250,7 @@
 },
 {
 "key":"至臻弹幕",
-"name":"💖至臻4K",
+"name":"🅾️至臻4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_ZhiZhenGuard",
@@ -279,7 +268,7 @@
 },
 {
 "key":"浪酷弹幕版",
-"name":"💖浪酷4K",
+"name":"🅾️浪酷4K",
 "jar":"./ok.jar",
 "type":3,
 "api":"csp_TianTianGuard",
@@ -347,7 +336,7 @@
 },
 {
 "key":"索尼资源",
-"name":"🧩索尼秒播",
+"name":"🅿️索尼秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/pg.jar",
 "type":1,
 "api":"https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
@@ -387,7 +376,7 @@
 "quickSearch":1
 },
 {"key":"Guazi",
-"name":"🍉瓜子秒播",
+"name":"🅿️瓜子秒播",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/pg.jar",
 "type":3,
 "api":"csp_Guazi",
@@ -718,7 +707,7 @@
 },
 {
 "key":"WexTJso",
-"name":"🌐TJ盘搜",
+"name":"☯️TJ盘搜",
 "jar":"./wex.jar",
 "type":3,
 "api":"csp_WexTJsoGuard",
