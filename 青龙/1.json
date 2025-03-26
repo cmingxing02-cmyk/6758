@@ -4,26 +4,15 @@
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
 {
-"key":"Douban",
-"name":"🐲青龙推荐0326",
-"jar":"./wex.txt",
-"type":3,
-"api":"csp_DoubanGuard",
-"searchable":0,
-"quickSearch":0,
-"filterable":0,
-"ext":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1729769265800/douban.json"
+"key": "豆",
+"name":"🐲青龙推荐",
+"type": 3,
+"api": "csp_DouDouGuard",
+"indexs": 1,
+"searchable": 0,
+"quickSearch": 0,
+"changeable": 0
 },
-    {
-      "key": "豆",
-      "name":"🐲青龙推荐",
-      "type": 3,
-      "api": "csp_DouDouGuard",
-      "indexs": 1,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
 {
 "key":"玩偶",
 "name":"🧸玩偶哥哥",
