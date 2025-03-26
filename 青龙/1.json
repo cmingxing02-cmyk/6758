@@ -14,17 +14,16 @@
 "filterable":0,
 "ext":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1729769265800/douban.json"
 },
-{
-"key":"本地更新",
-"name":"📂本地更新",
-"type":3,
-"jar":"https://gitee.com/liu_wuyou/box/raw/master/jar/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
-"api":"csp_Market",
-"searchable":0,
-"changeable":0,
-"indexs":0,
-"ext":"https://gitee.com/yiwu369/6758/raw/master/6758.txt"
-},
+    {
+      "key": "豆",
+      "name":"🐲青龙推荐",
+      "type": 3,
+      "api": "csp_DouDouGuard",
+      "indexs": 1,
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
 {
 "key":"玩偶",
 "name":"🧸玩偶哥哥",
