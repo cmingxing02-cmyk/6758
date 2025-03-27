@@ -6,7 +6,7 @@
     "sites": [
         {
             "key": "豆瓣",
-            "name": "🦜我不是朱雀",
+            "name": "🦜我是┃朱雀",
             "type": 3,
             "api": "csp_Douban",
             "searchable": 0
@@ -50,7 +50,7 @@
         },
 {
 "key":"Bili",
-"name":"🅱️哔哔合集",
+"name":"🅱️哔哔┃合集",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/fan.jar",
 "type":3,
 "api":"csp_BiliGuard",
