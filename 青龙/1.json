@@ -92,10 +92,13 @@
 "短剧",
 "海外剧",
 "综艺",
-"动漫"{
+"动漫"
+],
+"ext":""},
+{
 "key":"瓜子",
 "name":"🍉瓜子2秒播",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok1.jar",
+"jar":"./ok1.jar",
 "type":3,
 "api":"csp_GuaziGuard",
 "searchable":1,
@@ -107,9 +110,6 @@
 },
 "timeout":10
 },
-],
-"ext":""},
-
 {
 "key":"贱贱",
 "name":"🧲荐片影视",
