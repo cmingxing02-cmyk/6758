@@ -635,6 +635,12 @@ likeGecko)Chrome/118.0.0.0MobileSafari/537.36"}}},
 "api":"https://gitee.com/yiwu369/6758/raw/master/jar/kzb.py",
 "ext":{}
 },
+{
+"name":"📺快体育",
+"type":3,
+"api":"https://gitee.com/yiwu369/6758/raw/master/jar/kzbty.py",
+"ext":{}
+},
 {"name":"📺青龙电视",
 "type":0,
 "url":"https://6758.kstore.space/666.txt",
