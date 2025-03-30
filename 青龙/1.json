@@ -224,8 +224,17 @@
 "filterable":0
 },
 {
+"key":"Wexbiliys",
+"name":"🅱️哔哩影视",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/wex.jar",
+"type":3,
+"api":"csp_WexbiliysGuard",
+"searchable":1,
+"changeable":1
+},
+{
 "key":"bili",
-"name":"🅱️哔哔合集",
+"name":"🅱️哔哩合集",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/wex.jar",
 "type":3,
 "api":"csp_BiliGuard",
@@ -243,7 +252,7 @@
 },
 {
 "key":"biliych",
-"name":"🅱️哔哔歌曲",
+"name":"🅱️哔哩歌曲",
 "jar":"https://gitee.com/yiwu369/6758/raw/master/jar/wex.jar",
 "type":3,
 "api":"csp_BiliGuard",
