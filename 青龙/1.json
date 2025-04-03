@@ -6,7 +6,7 @@
 {
 "key":"浪酷弹幕版",
 "name":"🧩潮南影视",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok1.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
 "type":3,
 "api":"csp_TianTianGuard",
 "searchable":1,
@@ -98,7 +98,7 @@
 {
 "key":"瓜子",
 "name":"🍉瓜子2秒播",
-"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok1.jar",
+"jar":"https://gitee.com/yiwu369/6758/raw/master/jar/ok.jar",
 "type":3,
 "api":"csp_GuaziGuard",
 "searchable":1,
