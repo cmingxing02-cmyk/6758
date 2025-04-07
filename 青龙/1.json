@@ -3,13 +3,23 @@
 "wallpaper":"https://6758.kstore.space/%E6%9C%AC%E5%9C%B0%E5%A3%81%E7%BA%B8.jpg",
 "logo":"https://gd-hbimg.huaban.com/ca8b4e7379e601bca6eb21c33c1994e59e991b481ec6c7-RbvXmL_fw658",
 "sites":[
-    {"key":"豆",
+{"key":"豆",
 "name":"🐲青龙推荐",
 "type":3,
 "api":"csp_DouDouGuard",
 "indexs":1,
 "searchable":0,
 "filterable":0
+},
+{
+"key":"本地更新",
+"name":"📂神州更新",
+"type":3,
+"jar":"https://gitee.com/liu_wuyou/box/raw/master/jar/%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0.jar",
+"api":"csp_Market",
+"searchable":0,
+"indexs":0,
+"ext":"https://6758.kstore.space/6758.txt"
 },
 {
 "key":"浪酷弹幕版",
