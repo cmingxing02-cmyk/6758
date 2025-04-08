@@ -398,7 +398,7 @@ likeGecko)Chrome/118.0.0.0MobileSafari/537.36"}}},
 {
 "name":"📺快直播",
 "type":3,
-"api":"http://cqshushu.ggff.net:2086/fm/kzb.py",
+"api":"https://gitee.com/yiwu369/6758/raw/master/jar/kzb.py",
 "ext":{}
 },
 {
@@ -412,6 +412,7 @@ likeGecko)Chrome/118.0.0.0MobileSafari/537.36"}}},
 "url":"https://6758.kstore.space/666.txt",
 "playerType":1,
 "ua":"okhttp/3.15",
+"epg":"https://diyp10.112114.xyz/",
 "logo":"https://epg.112114.xyz/logo/{name}.png"}
 ]
 }
