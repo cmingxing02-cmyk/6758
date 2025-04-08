@@ -62,7 +62,7 @@
 },
 {
 "key":"热门",
-"name":"热门┃秒播",
+"name":"热门秒播",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_TTian",
@@ -71,7 +71,7 @@
 },
 {
 "key":"追剧",
-"name":"追剧┃秒播",
+"name":"追剧秒播",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_TTian",
@@ -80,7 +80,7 @@
 },
 {
 "key":"HD",
-"name":"HD┃App",
+"name":"HDApp",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_Hudie",
@@ -96,7 +96,7 @@
 },
 {
 "key":"Lib",
-"name":"Lib┃直连",
+"name":"Lib直连",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_Lib",
@@ -107,7 +107,7 @@
 },
 {
 "key":"NoSearch_csp_DiDuan",
-"name":"低端┃无搜索",
+"name":"低端无搜索",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_Ddrk",
@@ -118,7 +118,7 @@
 },
 {
 "key":"快看",
-"name":"快看┃直连",
+"name":"快看直连",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_Kuaikan",
@@ -129,7 +129,7 @@
 },
 {
 "key":"ZXZJ",
-"name":"在线┃直连",
+"name":"在线直连",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "api":"csp_Zxzj",
 "type":3,
@@ -141,7 +141,7 @@
 },
 {
 "key":"csp_Auete",
-"name":"Auete┃无搜索",
+"name":"Auete无搜索",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_Auete",
@@ -578,7 +578,7 @@
 },
 {
 "key":"AI2",
-"name":"AI2┃仅搜索",
+"name":"AI2仅搜索",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_AI",
@@ -590,7 +590,7 @@
 },
 {
 "key":"AI3",
-"name":"AI3┃仅搜索",
+"name":"AI3仅搜索",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
 "type":3,
 "api":"csp_AI",
