@@ -445,15 +445,6 @@
 "影视解说"
 ]},
 {
-"key":"PanSearch",
-"name":"盘搜搜索",
-"jar":"http://xn--oev29b.top/files/fengdou.jar;md5;289c8d77e706991514919754146aaf18",
-"type":3,
-"api":"csp_PanSearch",
-"searchable":1,
-"timeout":3
-},
-{
 "key":"追剧",
 "name":"追剧秒播",
 "jar":"http://tv.laohu.cool/lh250220.jar;md5;6878c4945c8ddfa80b052f14311377f2",
