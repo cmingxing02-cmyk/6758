@@ -1,5 +1,5 @@
 {
-	"spider":"./pg.jar",
+	"spider":"https://gitee.com/yiwu369/6758/raw/master/jar/pg.jar",
 	"sites":[
 		{
 			"key": "豆瓣",
