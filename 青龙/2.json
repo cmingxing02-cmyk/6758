@@ -514,9 +514,10 @@
 },
 {"name":"📺青龙电视",
 "type":0,
-"url":"https://6758.kstore.space/666.txt",
+"url":"http://dijia567.tv.inf.ua/xywl/uploads/666.txt",
 "playerType":1,
-"User-Agent":"okhttp/3.15",
-"epg":"https://diyp99.112114.xyz"}
+"User-Agent":"okhttp/5.0.0-alpha.14",
+"epg":"https://diyp99.112114.xyz",
+"logo":"https://epg.112114.xyz/logo/{name}.png"}
 ]
 }
