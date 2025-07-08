@@ -6,7 +6,7 @@
         "name": "神州本地包",
         "url": "https://gitee.com/yiwu369/6758/raw/master/神州.zip",
         "icon": "https://6758.kstore.space/%E6%9C%AC%E5%9C%B0%E5%A3%81%E7%BA%B8.jpg",
-        "version": "06_19更完重启"
+        "version": "07_08更完重启"
       }
     ]
   },
@@ -17,7 +17,7 @@
         "name": "神州本地包",
         "url": "https://gitee.com/yiwu369/6758/raw/master/神州.zip",
         "icon": "https://6758.kstore.space/%E6%9C%AC%E5%9C%B0%E5%A3%81%E7%BA%B8.jpg",
-        "version": "06_19更完重启"
+        "version": "07_08更完重启"
       }
     ]
   }
